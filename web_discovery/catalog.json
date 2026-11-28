@@ -19100,7 +19100,8 @@
       "search_author": "Papias",
       "matched_authors": [
         "Papias",
-        "Clement of Rome"
+        "Clement of Rome",
+        "Justin Martyr"
       ]
     },
     "thedidache": {
@@ -20080,7 +20081,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather03robeuoft": {
@@ -20123,7 +20127,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather04robeuoft": {
@@ -20166,7 +20173,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather05robeuoft": {
@@ -20209,7 +20219,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather06robeuoft": {
@@ -20252,7 +20265,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather08robeuoft": {
@@ -20295,7 +20311,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather09robeuoft": {
@@ -20338,7 +20357,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antenicenefather10robeuoft": {
@@ -20381,7 +20403,10 @@
       "search_author": "Cyprian",
       "matched_authors": [
         "Cyprian",
-        "Origen"
+        "Origen",
+        "Justin Martyr",
+        "Athenagoras",
+        "Tertullian"
       ]
     },
     "antichristiansoc00draw": {
@@ -21672,7 +21697,8 @@
       "title": "Ante Nicene Fathers, Vol 4",
       "search_author": "Origen",
       "matched_authors": [
-        "Origen"
+        "Origen",
+        "Tertullian"
       ]
     },
     "ante-nicene-fathers-vol-9": {
@@ -34003,6 +34029,3021 @@
       "matched_authors": [
         "Arno C. Gaebelein"
       ]
+    },
+    "ptsem_ethiopian_mss_4-2": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1948-07-08T00:00:00Z",
+      "identifier": "ptsem_ethiopian_mss_4-2",
+      "title": "Letter to Dr. Kenneth Gapp from Donald Grey Barnhouse",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "genesisdevotiona0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1970-01-01T00:00:00Z",
+      "identifier": "genesisdevotiona0000barn",
+      "title": "Genesis; a devotional commentary",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "expositionsofbib0002barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "expositionsofbib0002barn",
+      "title": "Expositions of Bible doctrines : taking the Epistle to the Romans as a point of departure",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "expositionsofbib0004barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "expositionsofbib0004barn",
+      "title": "Expositions of Bible doctrines : taking the Epistle to the Romans as a point of departure",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "expositionsofbib0003barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "expositionsofbib0003barn",
+      "title": "Expositions of Bible doctrines : taking the Epistle to the Romans as a point of departure",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "expositionsofbib0001barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "expositionsofbib0001barn",
+      "title": "Expositions of Bible doctrines : taking the Epistle to the Romans as a point of departure",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "letmeillustratem0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1967-01-01T00:00:00Z",
+      "identifier": "letmeillustratem0000barn",
+      "title": "Let me illustrate : more than 400 stories, anecdotes & illustrations",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "bibletruthillust0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1979-01-01T00:00:00Z",
+      "identifier": "bibletruthillust0000barn",
+      "title": "Bible truth illustrated",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "expositorymessag0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1952-01-01T00:00:00Z",
+      "identifier": "expositorymessag0000barn",
+      "title": "Expository messages on the whole Bible, taking the Epistle to the Romans as a point of departure",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "crossthroughopen0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1961-01-01T00:00:00Z",
+      "identifier": "crossthroughopen0000barn",
+      "title": "The cross through the open tomb",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "isanybodyupthere0000barn": {
+      "creator": "Barnhouse, Donald, 1927-",
+      "date": "1977-01-01T00:00:00Z",
+      "identifier": "isanybodyupthere0000barn",
+      "title": "Is anybody up there? : Santa Claus, flying saucers, and God",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "lovelife0000barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960, author",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "lovelife0000barn",
+      "title": "The love life",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "letmeillustrates00barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1967-01-01T00:00:00Z",
+      "identifier": "letmeillustrates00barn",
+      "title": "Let me illustrate; stories, anecdotes, illustrations",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "invisiblewarpano00barn": {
+      "creator": "Barnhouse, Donald Grey, 1895-1960",
+      "date": "1996-01-01T00:00:00Z",
+      "identifier": "invisiblewarpano00barn",
+      "title": "The invisible war : the panorama of the continuing conflict between good & evil",
+      "search_author": "Donald Barnhouse",
+      "matched_authors": [
+        "Donald Barnhouse"
+      ]
+    },
+    "ungersbibledicti0000merr_o7u1": {
+      "creator": "Merrill F. Unger",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_o7u1",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_m2w2": {
+      "creator": "Merrill F. Unger",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_m2w2",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_x6y5": {
+      "creator": "Merrill F. Unger",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_x6y5",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_b9g0": {
+      "creator": "Merrill F. Unger",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_b9g0",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "priciplesofexpos0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "priciplesofexpos0000merr",
+      "title": "Priciples of Expository Preaching",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "introductoryguid0000merr_o3b8": {
+      "creator": "Merrill F. Unger",
+      "date": "1951-01-01T00:00:00Z",
+      "identifier": "introductoryguid0000merr_o3b8",
+      "title": "Introductory guide to the old testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "biblicaldemonolo0000unge_q9n1": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1952-01-01T00:00:00Z",
+      "identifier": "biblicaldemonolo0000unge_q9n1",
+      "title": "Biblical demonology; a study of the spiritual forces behind the present world unrest",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_S0-BQA-713": {
+      "creator": "Merrill F. Unger",
+      "date": "1985-01-01T00:00:00Z",
+      "identifier": "bwb_S0-BQA-713",
+      "title": "Principles of expository preaching",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "vinesexpositoryd0000wevi": {
+      "creator": "W.E. Vine, M.E., Merrill F. Unger, Th.M., Th.D., Ph.D., William White, Jr., Th.M., Ph.D.",
+      "date": "1976-01-01T00:00:00Z",
+      "identifier": "vinesexpositoryd0000wevi",
+      "title": "Vines Expository Dictionary of Biblical Words",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_e2z9": {
+      "creator": "Merrill F. Unger",
+      "date": "1979-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_e2z9",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_p5e1": {
+      "creator": "Merrill F. Unger",
+      "date": "1979-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_p5e1",
+      "title": "Ungers Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_Y0-DSN-054": {
+      "creator": "merrill f. unger",
+      "date": "1970-01-01T00:00:00Z",
+      "identifier": "bwb_Y0-DSN-054",
+      "title": "unger's bible dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_W9-CZG-881": {
+      "creator": "merrill F. unger",
+      "date": "1970-01-01T00:00:00Z",
+      "identifier": "bwb_W9-CZG-881",
+      "title": "Archaeology and the old testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_i1y6": {
+      "creator": "merrill f. unger",
+      "date": "1965-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_i1y6",
+      "title": "unger's bible dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_a8f4": {
+      "creator": "Merrill F. Unger",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_a8f4",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr_s6i2": {
+      "creator": "Merrill F. Unger and Robert F. Ramey",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr_s6i2",
+      "title": "Unger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_Y0-CHZ-530": {
+      "creator": "Merrill F. Unger",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "bwb_Y0-CHZ-530",
+      "title": "Unnger's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_S0-AFO-659": {
+      "creator": "Merrill F. Unger",
+      "date": "1967-01-01T00:00:00Z",
+      "identifier": "bwb_S0-AFO-659",
+      "title": "Archaeology and the old testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_P9-DUB-958": {
+      "creator": "Merrill F. Unger",
+      "date": "1963-01-01T00:00:00Z",
+      "identifier": "bwb_P9-DUB-958",
+      "title": "Unger's Bible Commentary ZECHARIAH",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "acheologyoldtest0000merr": {
+      "creator": "merrill f. unger",
+      "date": "1960-01-01T00:00:00Z",
+      "identifier": "acheologyoldtest0000merr",
+      "title": "acheology and old testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "starlitpathsforp0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "1958-01-01T00:00:00Z",
+      "identifier": "starlitpathsforp0000merr",
+      "title": "Starlit Paths for Pilgrim Feet",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "principlesofexpo0000merr_f9w2": {
+      "creator": "Merrill F. Unger",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "principlesofexpo0000merr_f9w2",
+      "title": "Principles of Expository Preaching",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "israelaramaeanso0000merr": {
+      "creator": "MERRILL F. UNGER, TH.D., PH.D.",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "israelaramaeanso0000merr",
+      "title": "ISRAEL AND THE ARAMAEANS OF DAMASCUS",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "godfilledlife0000unse_r4l8": {
+      "creator": [
+        "The God-Filled Life",
+        "Merrill F. Unger"
+      ],
+      "date": "1959-01-01T00:00:00Z",
+      "identifier": "godfilledlife0000unse_r4l8",
+      "title": "The God-filled life",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_W9-CZG-761": {
+      "creator": "Merrill F. Unger",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "bwb_W9-CZG-761",
+      "title": "Ungler's Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "archaeologynewte0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "archaeologynewte0000unge",
+      "title": "Archaeology and the New Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "archaeologyoldte0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "archaeologyoldte0000merr",
+      "title": "Archaeology and the Old Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "archeologyoldtes0000merr_i1y4": {
+      "creator": "Merrill F. Unger",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "archeologyoldtes0000merr_i1y4",
+      "title": "Archeology and the old testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "archeologyoldtes0000merr_x0q3": {
+      "creator": "Merrill F. Unger, Th.D., Ph.D.",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "archeologyoldtes0000merr_x0q3",
+      "title": "Archeology and the Old Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "archeologyoldtes0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "archeologyoldtes0000unge",
+      "title": "Archeology and the Old Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "baptismgiftsofho00unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1974-01-01T00:00:00Z",
+      "identifier": "baptismgiftsofho00unge",
+      "title": "The baptism and gifts of the Holy Spirit",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "baptizingworkofh0000merr": {
+      "creator": "merrill f. unger",
+      "date": "1953-01-01T00:00:00Z",
+      "identifier": "baptizingworkofh0000merr",
+      "title": "the baptizing work of the holy spirit",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "beyondcrystalbal0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1973-01-01T00:00:00Z",
+      "identifier": "beyondcrystalbal0000unge",
+      "title": "Beyond the crystal ball",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "biblicaldemonolo0000merr_e2n4": {
+      "creator": "MERRILL F. UNGER, TH.D., PH.D.",
+      "date": "1952-01-01T00:00:00Z",
+      "identifier": "biblicaldemonolo0000merr_e2n4",
+      "title": "BIBLICAL DEMONOLOGY",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "biblicaldemonolo0000unge_q8e1": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1952-01-01T00:00:00Z",
+      "identifier": "biblicaldemonolo0000unge_q8e1",
+      "title": "Biblical demonology; a study of the spiritual forces behind the present world unrest",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_P9-APK-476": {
+      "creator": "Merrill F. Unger,Th.D., Ph.D",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "bwb_P9-APK-476",
+      "title": "Archaelogy and the Old Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_S0-ATO-644": {
+      "creator": "Merrill F. Unger, TH.D., PH. D",
+      "date": "1954-01-01T00:00:00Z",
+      "identifier": "bwb_S0-ATO-644",
+      "title": "Archeology and the Old Testament",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_S0-ATU-676": {
+      "creator": "Merrill F. Unger",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "bwb_S0-ATU-676",
+      "title": "Great Neglected Bible Prophecies",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "bwb_S0-AUM-295": {
+      "creator": "Merrill F. Unger",
+      "date": "1953-01-01T00:00:00Z",
+      "identifier": "bwb_S0-AUM-295",
+      "title": "Biblical demonology",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "concisebibledict0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "2000-08-01T00:00:00Z",
+      "identifier": "concisebibledict0000merr",
+      "title": "Concise Bible Dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "demonsinworldtod00unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1971-01-01T00:00:00Z",
+      "identifier": "demonsinworldtod00unge",
+      "title": "Demons in the world today : a study of occultism in the light of God's world",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "famousarchaeolog0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "famousarchaeolog0000merr",
+      "title": "Famous Archaeological Discoveries",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "greatneglectedbi0000merr": {
+      "creator": "merrill f. unger",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "greatneglectedbi0000merr",
+      "title": "great neglected bible prophecies",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "hodderbiblehandb0000unge_i9a0": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1984-01-01T00:00:00Z",
+      "identifier": "hodderbiblehandb0000unge_i9a0",
+      "title": "Hodder Bible handbook",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "israelaramaeanso0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1980-01-01T00:00:00Z",
+      "identifier": "israelaramaeanso0000unge",
+      "title": "Israel and the Aramaeans of Damascus",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "principlesofexpo0000merr": {
+      "creator": "Merrill F. Unger",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "principlesofexpo0000merr",
+      "title": "Principles of Expository Preaching",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "principlesofexpo0000merr_u7g5": {
+      "creator": "merrill f. unger, th.d., ph.,d.",
+      "date": "1955-01-01T00:00:00Z",
+      "identifier": "principlesofexpo0000merr_u7g5",
+      "title": "principles of expository preaching",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000merr": {
+      "creator": "Merrill F. unger",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000merr",
+      "title": "ungersbibledictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1957-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000unge",
+      "title": "Unger's Bible dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbibledicti0000unge_c8t1": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1985-01-01T00:00:00Z",
+      "identifier": "ungersbibledicti0000unge_c8t1",
+      "title": "Unger's Bible dictionary",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "ungersbiblehandb0000unge": {
+      "creator": "Unger, Merrill F. (Merrill Frederick), 1909-1980",
+      "date": "1966-01-01T00:00:00Z",
+      "identifier": "ungersbiblehandb0000unge",
+      "title": "Unger's Bible handbook : an essential guide to understanding the Bible",
+      "search_author": "Merrill F. Unger",
+      "matched_authors": [
+        "Merrill F. Unger"
+      ]
+    },
+    "operaphilonisiud00phil_0": {
+      "creator": "Philo, of Alexandria",
+      "date": "1614-01-01T00:00:00Z",
+      "identifier": "operaphilonisiud00phil_0",
+      "title": "Opera Philonis Iudæi exegetica in libros Mosis, de mundi opificio, historicos, & legales",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "ayemoshehkefimah00phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1838-01-01T00:00:00Z",
+      "identifier": "ayemoshehkefimah00phil",
+      "title": "Ḥaye Mosheh : ke-fi mah she-katvu be-hitḥalḳut 3 sefaraṿ / Yedidyah Aleksandri ha-mekhuneh Filon ha-Yehudi ; neʻetaḳ li-leshon ʻIvri ʻim heʻarot nosafot ... u-metsoraf le-zeh ... ʻAśeret ha-dibrot ... ʻod bo shelishyah ... min kat ha-isim ṿe-terapetim ... Yosef Flesh ...",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_2": {
+      "creator": "Philo, of Alexandria",
+      "date": "1742-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_2",
+      "title": "Philonos tou Ioudaiou ta heuriskomena hapanta. = Philonis Judæi opera quæ reperiri potuerunt omnia. Textum cum MSS. contulit, ... interpretationemque emendavit, universa notis & observationibus illustravit Thomas Mangey, ... 1742: Vol 2",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_1": {
+      "creator": "Philo, of Alexandria",
+      "date": "1742-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_1",
+      "title": "Philonos tou Ioudaiou ta heuriskomena hapanta. = Philonis Judæi opera quæ reperiri potuerunt omnia. Textum cum MSS. contulit, ... interpretationemque emendavit, universa notis & observationibus illustravit Thomas Mangey, ... 1742: Vol 1",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "the-complete-works-of-philo-complete-and-unabridged": {
+      "creator": "Philo of Alexandria",
+      "date": "1969-01-01T00:00:00Z",
+      "identifier": "the-complete-works-of-philo-complete-and-unabridged",
+      "title": "The Complete Works Of Philo Complete And Unabridged",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "essentialphilo0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1971-01-01T00:00:00Z",
+      "identifier": "essentialphilo0000phil",
+      "title": "The essential Philo",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "quaestionesetsol0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1992-01-01T00:00:00Z",
+      "identifier": "quaestionesetsol0000phil",
+      "title": "Quaestiones et solutiones in Exodum I et II : e versione armeniaca et fragmenta graeca",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "worksofphilojuda0002phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1854-01-01T00:00:00Z",
+      "identifier": "worksofphilojuda0002phil",
+      "title": "The works of Philo Judaeus, the contemporary of Josephus",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0000phil_n0t5": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0000phil_n0t5",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0000phil_w3q9": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0000phil_w3q9",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0000phil",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0003phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0003phil",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0000phil_s2a3": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0000phil_s2a3",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0007pt2phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0007pt2phil",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0000phil_m7r9": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0000phil_m7r9",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "operaqvaesvpersv0006phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "operaqvaesvpersv0006phil",
+      "title": "Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "philo0001unse_x2f9": {
+      "creator": "Philo, of Alexandria",
+      "date": "1953-01-01T00:00:00Z",
+      "identifier": "philo0001unse_x2f9",
+      "title": "Questions and answers on Genesis",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "philo0005unse": {
+      "creator": "Philo, of Alexandria",
+      "date": "1949-01-01T00:00:00Z",
+      "identifier": "philo0005unse",
+      "title": "Philo : with an English translation",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil_n7k3": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil_n7k3",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil_x3t7": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil_x3t7",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil_h6t7": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil_h6t7",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil_y5l3": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil_y5l3",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0000phil_o1e9": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0000phil_o1e9",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo0001phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo0001phil",
+      "title": "Die Werke Philos von Alexandria in deutscher Übersetzung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "aboutcontemplati0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1987-01-01T00:00:00Z",
+      "identifier": "aboutcontemplati0000phil",
+      "title": "About the contemplative life, or, The fourth book of the treatise concerning virtues",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "aboutcontemplati00philuoft": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Conybeare, F. C. (Frederick Cornwallis), 1856-1924"
+      ],
+      "date": "1895-01-01T00:00:00Z",
+      "identifier": "aboutcontemplati00philuoft",
+      "title": "About the contemplative life;",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bibliothekdergr00josegoog": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Josephus, Flavius"
+      ],
+      "date": "1865-01-01T00:00:00Z",
+      "identifier": "bibliothekdergr00josegoog",
+      "title": "Bibliothek der griechischen und römischen schriftsteller über judenthum und Juden in neuen uebertragungen und sammlungen ..",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_0s3-Xn-5k2MC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_0s3-Xn-5k2MC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_7B9xSYwwsV8C": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_7B9xSYwwsV8C",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_7lwLAAAAIAAJ": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Delaunay, Ferdinand Hippolyte, 1838-1890, ed"
+      ],
+      "date": "1867-01-01T00:00:00Z",
+      "identifier": "bub_gb_7lwLAAAAIAAJ",
+      "title": "Philon d'Alexandrie. Ecrits historiques; influence, luttes et persécutions des Juifs dans le monde romain",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_7pOj2t15dzQC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_7pOj2t15dzQC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb__hQJAQAAIAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb__hQJAQAAIAAJ",
+      "title": "Philonis Alexandrini Opera qvæ svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_BvtFyNx5gVMC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_BvtFyNx5gVMC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_deLSqg_Ih9QC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_deLSqg_Ih9QC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_fA44AQAAMAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1902-01-01T00:00:00Z",
+      "identifier": "bub_gb_fA44AQAAMAAJ",
+      "title": "Philonis Alexandrini Opera qvae svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_hIC6R70QO4kC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_hIC6R70QO4kC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_ILIR_SdZ1owC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_ILIR_SdZ1owC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_JhUJAQAAIAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1898-01-01T00:00:00Z",
+      "identifier": "bub_gb_JhUJAQAAIAAJ",
+      "title": "Philonis Alexandrini Opera qvæ svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_jTA1AAAAIAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1906-01-01T00:00:00Z",
+      "identifier": "bub_gb_jTA1AAAAIAAJ",
+      "title": "Philonis Alexandrini Opera qvæ svpersvnt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_Jy8_UMa_B_YC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_Jy8_UMa_B_YC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_kLRzSHTo6vcC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_kLRzSHTo6vcC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_MI2fQEmNGIQC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Bernays, Jacob, 1824-1881. tr"
+      ],
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "bub_gb_MI2fQEmNGIQC",
+      "title": "Die unter Philon's werken stehende schrift Ueber die unzerstörbarkeit des weltalls",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_mIpOAAAAYAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1898-01-01T00:00:00Z",
+      "identifier": "bub_gb_mIpOAAAAYAAJ",
+      "title": "Opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_POTm59x8WikC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_POTm59x8WikC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_rCLWAAAAMAAJ": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Cohn, Leopold, 1856-1915, ed",
+        "Wendland, Paul, 1864-1915 ed",
+        "Reiter, Siegfried, 1863-1942 ed",
+        "Leisegang, Hans, 1890-1951"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_rCLWAAAAMAAJ",
+      "title": "Philonis Alexandrini Opera qv □svpersvnt:",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_sqKFQNgkSycC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_sqKFQNgkSycC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_UiZEAQAAMAAJ": {
+      "creator": "Philo, of Alexandria",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_UiZEAQAAMAAJ",
+      "title": "Opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_UyLWAAAAMAAJ": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Cohn, Leopold, 1856-1915, ed",
+        "Wendland, Paul, 1864-1915 ed",
+        "Reiter, Siegfried, 1863-1942 ed",
+        "Leisegang, Hans, 1890-1951"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_UyLWAAAAMAAJ",
+      "title": "Philonis Alexandrini Opera qv □svpersvnt:",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_VInXufxZrUwC": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Wendland, Paul, 1864-1915",
+        "Cohn, Leopold, 1856-1915",
+        "Reiter, Siegfried, 1863-1942"
+      ],
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_VInXufxZrUwC",
+      "title": "Philonis Alexandrini opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "bub_gb_WYtOAAAAYAAJ": {
+      "creator": "Philo (of Alexandria.)",
+      "date": "1896-01-01T00:00:00Z",
+      "identifier": "bub_gb_WYtOAAAAYAAJ",
+      "title": "Opera quae supersunt",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "commentaireallgo00phil": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Bréhier, Emile, 1876-1952"
+      ],
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "commentaireallgo00phil",
+      "title": "Commentaire allégorique des saintes lois [microform], après l'uvre des six jours",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "contemplativelif00phil": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Winston, David"
+      ],
+      "date": "1981-01-01T00:00:00Z",
+      "identifier": "contemplativelif00phil",
+      "title": "The contemplative life ; The giants ; and, Selections",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "cu31924026678130": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Harris, J. Rendel (James Rendel), 1852-1941, ed"
+      ],
+      "date": "1886-01-01T00:00:00Z",
+      "identifier": "cu31924026678130",
+      "title": "Fragments of Philo Judaeus",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "desjudenphilobu00philgoog": {
+      "creator": "Philo, of Alexandria",
+      "date": "1841-01-01T00:00:00Z",
+      "identifier": "desjudenphilobu00philgoog",
+      "title": "Des Juden Philo Buch von der Weltschöpfung",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0000phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0000phil",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0000phil_c3e6": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0000phil_c3e6",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0000phil_e2g4": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0000phil_e2g4",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0000phil_v9q1": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0000phil_v9q1",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0000phil_w9n3": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0000phil_w9n3",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0002phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0002phil",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkeindeutsc0003phil": {
+      "creator": "Philo, of Alexandria",
+      "date": "1962-01-01T00:00:00Z",
+      "identifier": "diewerkeindeutsc0003phil",
+      "title": "Die Werke in deutscher übersetzung. [Von] Philo von Alexandria. Hrsg. von Leopold Cohn [et al.]",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "diewerkephilosvo02philuoft": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Heinemann, Yizhak, 1876-1957",
+        "Adler, Maximilian"
+      ],
+      "date": "1910-01-01T00:00:00Z",
+      "identifier": "diewerkephilosvo02philuoft",
+      "title": "Die Werke Philos von Alexandria. Hrsg. [und übers.] von I. Heinemann [und] M. Alder",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "EisOrganonArist00Aris": {
+      "creator": [
+        "Aristotle",
+        "Manuzio, Aldo, 1449 or 1450-1515",
+        "Forteguerri, Scipione, 1466-1515",
+        "Bondinus, Alexander, active 15th century",
+        "Galen",
+        "Pseudo-Galenus",
+        "Philo, of Alexandria",
+        "Theophrastus",
+        "Porphyry, approximately 234-approximately 305",
+        "Alexander, of Aphrodisias",
+        "Aristotle. Organon",
+        "Amboise, Jacques-Marius d', 1538-1611, former owner. DSI",
+        "Chiesa della missione (Mondovì, Italy), former owner. DSI",
+        "Burndy Library, donor. DSI"
+      ],
+      "date": "1495-01-01T00:00:00Z",
+      "identifier": "EisOrganonArist00Aris",
+      "title": "Eis Organon Aristotelous. ; Anōnymon ...",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "elheroeestoico00phil": {
+      "creator": [
+        "Philo, of Alexandria",
+        "Fernandez Vinjoy, Manuel José"
+      ],
+      "date": "1789-01-01T00:00:00Z",
+      "identifier": "elheroeestoico00phil",
+      "title": "El heroe estoico, ó, El hombre libre, discurso en que se prueba, que no puede haber verdadera libertad donde no domina la virtud;",
+      "search_author": "Philo of Alexandria",
+      "matched_authors": [
+        "Philo of Alexandria"
+      ]
+    },
+    "IA41547023_0077": {
+      "creator": "Martyr, Justin",
+      "date": "1861-01-16T00:00:00Z",
+      "identifier": "IA41547023_0077",
+      "title": "Les Deux Apologies de Justin Martyr au Point de Vue Dogmatique",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "touhagiouioustinouphilosophoukaimarturos": {
+      "creator": "Martyr, Justin, Saint",
+      "date": "1551-01-01T00:00:00Z",
+      "identifier": "touhagiouioustinouphilosophoukaimarturos",
+      "title": "Tou Hagiou Ioustinou philosophou kai marturos",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "marcusaureliushi0000marc": {
+      "creator": "MARCUS AURELIUS, LUCIAN,JUSTIN MARTYR, AND WALTER PATER",
+      "date": "1945-01-01T00:00:00Z",
+      "identifier": "marcusaureliushi0000marc",
+      "title": "MARCUS AURELIUS AND HIS TIMES",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "antenicenechrist0002just": {
+      "creator": "Justin Martyr and Athenagoras",
+      "date": "1867-01-01T00:00:00Z",
+      "identifier": "antenicenechrist0002just",
+      "title": "Ante-Nicene Christian Library",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr",
+        "Athenagoras"
+      ]
+    },
+    "siustiniphilosop12just": {
+      "creator": "Justin, martyr, saint",
+      "date": "1847-01-01T00:00:00Z",
+      "identifier": "siustiniphilosop12just",
+      "title": "S Iustini philosophi et martyris opera quae feruntur omnia. Ad optimos libros mss. partim nondum collatos recensuit, prolegomenis adnotatione versione instruxit, indices adiecit Ioann Carol. Theod. Otto",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_tou-hagiou-ioustinou-phi_justin-martyr-saint_1768": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1768-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_tou-hagiou-ioustinou-phi_justin-martyr-saint_1768",
+      "title": "Tou hagiou Ioustinou philosophou kai martyros Apologiai hyper Christianon. = Sancti Justini philosophi et martyris Apologiæ pro Christianis. Græce et Latine. Interpretationem latinam ad græca aptius accommodavit, et annotationes adjecit Carolus As",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_st-justin-the-philosoph_justin-martyr-saint_1757": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1757-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_st-justin-the-philosoph_justin-martyr-saint_1757",
+      "title": "St. Justin the philosopher and martyr, his exhortations to the Gentiles. Translated from the Greek by the Reverend Mr. Thomas Moses ... 1757",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_ioustinou-philosophou-ka_justin-martyr-saint_1722": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1722-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_ioustinou-philosophou-ka_justin-martyr-saint_1722",
+      "title": "Ioustinou philosophou kai martyros Apologia hyper Christianon pros Antoninon ton eusebe, Apologia 2 hyper Christianon pros ten Romaion Synkleton, Pros Tryphona Ioudaion dialogos. ... Cum notis & emendationibus Styani Thirlbii. 1722",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_loustinou-philosophou-ka_justin-martyr-saint_1722": {
+      "creator": "Justin, Martyr, Saint.",
+      "date": "1722-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_loustinou-philosophou-ka_justin-martyr-saint_1722",
+      "title": "loustinou philosophou kai martyros Apologia = Justini philosophi & martyris Apologiae duae et Dialogus cum Tryphone Judaeo. Cum notis & emendationibus Styani Thirlbii. 1722",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1719": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1719-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1719",
+      "title": "Sancti Justini philosophi & martyris cum Tryphone Judæo Dialogus, cum Latinâ Joannis Langi versione, ... Annexis insuper ad calcem annotationibus Langi & Kortholti; ... Edita à Samuele Jebb. 1719",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1703": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1703-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1703",
+      "title": "Sancti Justini philosophi & martyris Apologia secunda pro Christianis, Oratio cohortatoria, Oratio ad Græcos, et De monarchia liber : cum latina Joannis Langi versione, ... subjunctis emendationibus & notis Roberti & Henrici Stephanorum, Perionii, Billii, ... annexis insuper ... annotationibus Langi & Kortholti, ... edita ab H. Hutchin ... 1703",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "justin-martyr-and-gods-plans-oikonomia": {
+      "creator": "Justin Martyr",
+      "date": "1980-01-01T00:00:00Z",
+      "identifier": "justin-martyr-and-gods-plans-oikonomia",
+      "title": "Justin Martyr And Gods Plans Oikonomia",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "worksnowextantof0040just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1861-01-01T00:00:00Z",
+      "identifier": "worksnowextantof0040just",
+      "title": "The works now extant of S. Justin the Martyr",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "worksnowextantof0040just_r9f7": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1861-01-01T00:00:00Z",
+      "identifier": "worksnowextantof0040just_r9f7",
+      "title": "The works now extant of S. Justin the Martyr",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bib_fict_4102644_2": {
+      "creator": "Justin Martyr (pseud.) ; von Otto, Johann K. T. (Johann Karl Theodor) (ed.)",
+      "date": "1843-01-01T00:00:00Z",
+      "identifier": "bib_fict_4102644_2",
+      "title": "S. Justini philosophi et martyris opera. Recensuit prolegomenis adnotatione ac versione instruxit indicesque adjecit Joann. Carol. Theod. Otto Jenensis Philosophiae Doctor Candidatus Societatis Latinae Jenensis [...]",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "bib_fict_4102644_1": {
+      "creator": "Justin Martyr (pseud.) ; von Otto, Johann K. T. (Johann Karl Theodor) (ed.) ; Baumgarten-Crusius, Ludwig F. O. (Ludwig Friedrich Otto) (ed.)",
+      "date": "1842-01-01T00:00:00Z",
+      "identifier": "bib_fict_4102644_1",
+      "title": "S. Justini philosophi et martyris opera. Recensuit prolegomenis adnotatione ac versione instruxit indicesque adjecit Joann. Carol. Theod. Otto Jenensis Philosophiae Doctor Candidatus Societatis Latinae Jenensis […]",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operaquaeferuntu03p2just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "operaquaeferuntu03p2just",
+      "title": "Opera quae feruntur omnia ...",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operaquaeferuntu0000just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "operaquaeferuntu0000just",
+      "title": "Opera quae feruntur omnia ...",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operaquaeferuntu0002just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "operaquaeferuntu0002just",
+      "title": "Opera quae feruntur omnia ...",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operaquaeferuntu1pt2just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "operaquaeferuntu1pt2just",
+      "title": "Opera quae feruntur omnia ...",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operaquaeferuntu1pt1just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "operaquaeferuntu1pt1just",
+      "title": "Opera quae feruntur omnia ...",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "operarecensuitpr0000just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1842-01-01T00:00:00Z",
+      "identifier": "operarecensuitpr0000just",
+      "title": "Opera : Recensuit, prolegomenis adnotatione ac versione instruxit",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "firstapologyseco0000just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1948-01-01T00:00:00Z",
+      "identifier": "firstapologyseco0000just",
+      "title": "The first apology ; the second apology ; dialogue with Trypho ; exhortation to the Greeks",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "selectionsfromju0000just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1964-01-01T00:00:00Z",
+      "identifier": "selectionsfromju0000just",
+      "title": "Selections from Justin Martyr's Dialogue with Trypho, a Jew",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "dieapologienjust0000just": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1904-01-01T00:00:00Z",
+      "identifier": "dieapologienjust0000just",
+      "title": "Die Apologien Justins des Märtyrers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "40ALibraryOfFathersOfTheHolyCatholicV40": {
+      "creator": [
+        "Pusey, E. B. (Edward Bouverie), 1800-1882",
+        "Keble, John, 1792-1866",
+        "Newman, John Henry, 1801-1890",
+        "Justin, Martyr, Saint"
+      ],
+      "date": "1839-01-01T00:00:00Z",
+      "identifier": "40ALibraryOfFathersOfTheHolyCatholicV40",
+      "title": "Library of fathers of the Holy Catholic Church, Anterior to the Division of the East and West Volume 40: The Works Now Extant of S Justin the Martyr, translated, with notes and indices.",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologieprimaapo00just": {
+      "creator": "Justin Martyr, Saint",
+      "date": "1995-01-01T00:00:00Z",
+      "identifier": "apologieprimaapo00just",
+      "title": "Apologie",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologies00justgoog": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1987-01-01T00:00:00Z",
+      "identifier": "apologies00justgoog",
+      "title": "Apologies",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologiesjustin00gildgoog": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1877-01-01T00:00:00Z",
+      "identifier": "apologiesjustin00gildgoog",
+      "title": "The Apologies of Justin Martyr : to which is appended the Epistle to Diognetus",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologiesofjust00just": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Blunt, A. W. F. (Alfred Walter Frank), 1879-1957"
+      ],
+      "date": "1911-01-01T00:00:00Z",
+      "identifier": "apologiesofjust00just",
+      "title": "The Apologies of Justin Martyr",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologiesofjusti00just": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Gildersleeve, Basil L. (Basil Lanneau), 1831-1924"
+      ],
+      "date": "1877-01-01T00:00:00Z",
+      "identifier": "apologiesofjusti00just",
+      "title": "The apologies of Justin Martyr : to which is appended the epistle to Diognetus ; with an introduction and notes",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "apologiesofjusti01reev": {
+      "creator": [
+        "Reeves, William, 1667-1726",
+        "Justin, Martyr, Saint. Apologiae",
+        "Tertullian, ca. 160-ca. 230. Apologeticum",
+        "Minucius Felix, Marcus. Octavius",
+        "Vincent of Lérins, Saint, d. ca. 450. Commonitorium pro catholicae fidei antiquitate et universitate"
+      ],
+      "date": "1709-01-01T00:00:00Z",
+      "identifier": "apologiesofjusti01reev",
+      "title": "The apologies of Justin Martyr, Tertullian, and Minutius Felix, in defence of the Christian religion : with the Commonitory of Vincentius Lirinensis, concerning the primitive rule of faith, translated from their originals, with notes, for the advantage chiefly of English readers, and a preliminary discourse upon each author ; Together with a prefatory dissertation about the right use of the Fathers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr",
+        "Tertullian"
+      ]
+    },
+    "apologiesofjusti02reev": {
+      "creator": [
+        "Reeves, William, 1667-1726",
+        "Justin, Martyr, Saint. Apologiae",
+        "Tertullian, ca. 160-ca. 230. Apologeticum",
+        "Minucius Felix, Marcus. Octavius",
+        "Vincent of Lérins, Saint, d. ca. 450. Commonitorium pro catholicae fidei antiquitate et universitate"
+      ],
+      "date": "1709-01-01T00:00:00Z",
+      "identifier": "apologiesofjusti02reev",
+      "title": "The apologies of Justin Martyr, Tertullian, and Minutius Felix, in defence of the Christian religion : with the Commonitory of Vincentius Lirinensis, concerning the primitive rule of faith, translated from their originals, with notes, for the advantage chiefly of English readers, and a preliminary discourse upon each author ; Together with a prefatory dissertation about the right use of the Fathers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr",
+        "Tertullian"
+      ]
+    },
+    "areplytorevdrge00martgoog": {
+      "creator": "Justin Martyr",
+      "date": "1867-01-01T00:00:00Z",
+      "identifier": "areplytorevdrge00martgoog",
+      "title": "A Reply to the Rev. Dr. George Junkin's Treatise Entitled Sabbatismos",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "ATranslationOfTheEpistlesOfClement": {
+      "creator": [
+        "Chevallier, Temple, 1794-1873",
+        "Clement I, Pope. First epistle of Clement to the Corinthians. English",
+        "Polycarp, Saint, Bishop of Smyrna. Epistola ad Philippenses. English",
+        "Ignatius, Saint, Bishop of Antioch, -approximately 110. Epistolae. English",
+        "Justin, Martyr, Saint. Apologia prima. English",
+        "Tertullian, approximately 160-approximately 230. Apologeticum. English"
+      ],
+      "date": "1833-01-01T00:00:00Z",
+      "identifier": "ATranslationOfTheEpistlesOfClement",
+      "title": "A translation of the epistles of Clement of Rome, Polycarp, and Ignatius : and of the apologies of Justin Martyr and Tertullian",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr",
+        "Tertullian"
+      ]
+    },
+    "bub_gb_t-nRAAAAMAAJ": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1893-01-01T00:00:00Z",
+      "identifier": "bub_gb_t-nRAAAAMAAJ",
+      "title": "Des philosophen und märtyrers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "cu31924029180748": {
+      "creator": [
+        "Collinson, John, d. 1857",
+        "Justin, Martyr, Saint. Dialogue with Trypho",
+        "Eyre, O. J. sgn",
+        "Benton, G. L. fmo"
+      ],
+      "date": "1813-01-01T00:00:00Z",
+      "identifier": "cu31924029180748",
+      "title": "A key to the writings of the principal fathers of the Christian church, who flourished during the first three centuries: in eight sermons, preached before the University of Oxford in the year 1813; at the lecture founded by the Rev. John Bampton",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "cu31924050431844": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1861-01-01T00:00:00Z",
+      "identifier": "cu31924050431844",
+      "title": "The works now extant of S. Justin the Martyr",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "dialogueavectryp01just": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Archambault, Georges"
+      ],
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "dialogueavectryp01just",
+      "title": "Dialogue avec Tryphon",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "dialogueavectryp02just": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Archambault, Georges"
+      ],
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "dialogueavectryp02just",
+      "title": "Dialogue avec Tryphon",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "dieapologieenju00krgoog": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1891-01-01T00:00:00Z",
+      "identifier": "dieapologieenju00krgoog",
+      "title": "Die Apologieen Justins des Märtyrers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "diodorvontarsusv00just": {
+      "creator": [
+        "Justin, Martyr, Saint Spurious and doubtful works",
+        "Harnack, Adolf von, 1851-1930"
+      ],
+      "date": "1901-01-01T00:00:00Z",
+      "identifier": "diodorvontarsusv00just",
+      "title": "Diodor von Tarsus : Vier pseudojustinische Schriften als Eigentum Diodors",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "epistletodiognet00just": {
+      "creator": [
+        "Justin, Martyr, Saint. Spurious and doubtful works",
+        "Diognetus",
+        "Radford, Lewis Bostock, 1869-"
+      ],
+      "date": "1908-01-01T00:00:00Z",
+      "identifier": "epistletodiognet00just",
+      "title": "The Epistle to Diognetus",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "fathersofchurch0000unse": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1948-01-01T00:00:00Z",
+      "identifier": "fathersofchurch0000unse",
+      "title": "Saint Justin Martyr : the first apology ; The second apology ; Dialogue with Trypho ; Exhortation to the Greeks ; Discourse to the Greeks ; The monarchy, or The rule of God",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "firstapologyofju00just": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Kaye, John, 1783-1853"
+      ],
+      "date": "1889-01-01T00:00:00Z",
+      "identifier": "firstapologyofju00just",
+      "title": "The first apology of Justin Martyr, addressed to the Emperor Antoninus Pius : prefaced by some account of the writings and opinions of Justin Martyr",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "firstapologyofju00justuoft": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Kaye, John, 1783-1853"
+      ],
+      "date": "1912-01-01T00:00:00Z",
+      "identifier": "firstapologyofju00justuoft",
+      "title": "The first apology of Justin Martyr : addressed to the Emperor Antoninus Pius",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "firstsecondapolo00just_0": {
+      "creator": "Justin Martyr, Saint",
+      "date": "1996-01-01T00:00:00Z",
+      "identifier": "firstsecondapolo00just_0",
+      "title": "The first and second apologies",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "justinmartyrhis00justgoog": {
+      "creator": [
+        "Semisch, Karl Gottlieb, 1810-1888",
+        "Justin, Martyr, Saint"
+      ],
+      "date": "1843-01-01T00:00:00Z",
+      "identifier": "justinmartyrhis00justgoog",
+      "title": "Justin Martyr : his life, writings, and opinions",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "justinmartyrhis01justgoog": {
+      "creator": [
+        "Semisch, Karl Gottlieb, 1810-1888",
+        "Justin, Martyr, Saint"
+      ],
+      "date": "1843-01-01T00:00:00Z",
+      "identifier": "justinmartyrhis01justgoog",
+      "title": "Justin Martyr : his life, writings, and opinions",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "marcusaureliushi00luci": {
+      "creator": [
+        "Lucian, of Samosata",
+        "Justin, Martyr, Saint",
+        "Edman, Irwin, 1896-1954",
+        "Marcus Aurelius, Emperor of Rome, 121-180. Meditations. English",
+        "Pater, Walter, 1839-1894. Marius the Epicurean. Selections"
+      ],
+      "date": "1945-01-01T00:00:00Z",
+      "identifier": "marcusaureliushi00luci",
+      "title": "Marcus Aurelius and his times; the transition from paganism to Christianity, comprising Marcus Aurelius: Meditations; Lucian: Hermotimus, Icaromenippus; Justin Martyr: Dialogue with Trypho, First apology;",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "MN41580ucmf_1": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Benedictine Editors: Pfättisch",
+        "Benedictine Editors: Schnurrer",
+        "Pfättisch, Joannes Maria, 1877-1922"
+      ],
+      "date": "1933-01-01T00:00:00Z",
+      "identifier": "MN41580ucmf_1",
+      "title": "Justinus' des Philosophen und Märtyrers Apologien [microform]",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "MN41670ucmf_12": {
+      "creator": "Justin, Martyr, Saint",
+      "date": "1904-01-01T00:00:00Z",
+      "identifier": "MN41670ucmf_12",
+      "title": "Die Apologien Justins des Märtyrers",
+      "search_author": "Justin Martyr",
+      "matched_authors": [
+        "Justin Martyr"
+      ]
+    },
+    "inrealmofredempt0000athe": {
+      "creator": "Athenagoras T. Kokkinakis",
+      "date": "1948-01-01T00:00:00Z",
+      "identifier": "inrealmofredempt0000athe",
+      "title": "In The Realm of Redemption",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "atenagora-supplica-per-cristiani": {
+      "creator": "Athenagoras",
+      "date": "1913-01-01T00:00:00Z",
+      "identifier": "atenagora-supplica-per-cristiani",
+      "title": "Supplica Per I Cristiani",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "parentspriestsas0000kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1958-01-01T00:00:00Z",
+      "identifier": "parentspriestsas0000kokk",
+      "title": "Parents and priests as servants of redemption : an interpretation of the doctrines of the Eastern Orthodox Church on the sacraments of matrimony and priesthood",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "embassyforchrist00athe": {
+      "creator": "Athenagoras, active 2nd century",
+      "date": "1956-01-01T00:00:00Z",
+      "identifier": "embassyforchrist00athe",
+      "title": "Embassy for the Christians. The Resurrection of the dead",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "contemporaryeast00kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1956-01-01T00:00:00Z",
+      "identifier": "contemporaryeast00kokk",
+      "title": "Contemporary Eastern Orthodox and Roman Catholic communications : correspondence of Bishop Athenagoras Kokkinakis and J. Francis Cardinal McIntyre",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "bim_early-english-books-1475-1640_the-most-notable-and-exc_athenagoras_1573": {
+      "creator": "Athenagoras",
+      "date": "1573-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1475-1640_the-most-notable-and-exc_athenagoras_1573",
+      "title": "The most notable and excellent discourse... 1573",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "pleaforchristian0000aete": {
+      "creator": "Aeterna Press Athenagoras",
+      "date": "2015-10-26T00:00:00Z",
+      "identifier": "pleaforchristian0000aete",
+      "title": "A Plea for the Christians",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "bim_early-english-books-1641-1700_-op_athenagoras_1682": {
+      "creator": "Athenagoras.",
+      "date": "1682-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_-op_athenagoras_1682",
+      "title": "Τον... Αθεναγόρου ... Opera, ... 1682",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "bim_eighteenth-century_works-english-the-apo_athenagoras-christian-a_1714": {
+      "creator": "Athenagoras, Christian Apologist.",
+      "date": "1714-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_works-english-the-apo_athenagoras-christian-a_1714",
+      "title": "[Works. English] The apologeticks of the learned Athenian philosopher Athenagoras, I. For the Christian religion. II. For the truth of the Resurrection. Against the scepticks and infidels of that age. Together with a curious fragment of Justin Martyr ... And two other fragments: the one attributed ...Methodius, ... 1714",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "apotakerygmatamo0000cava": {
+      "creator": "Cavadas, Athenagoras",
+      "date": "1936-01-01T00:00:00Z",
+      "identifier": "apotakerygmatamo0000cava",
+      "title": "Apo ta kērygmata mou",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "apotakerygmatamo0002cava": {
+      "creator": "Cavadas, Athenagoras",
+      "date": "1936-01-01T00:00:00Z",
+      "identifier": "apotakerygmatamo0002cava",
+      "title": "Apo ta kērygmata mou",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "contemporaryeast0000kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1956-01-01T00:00:00Z",
+      "identifier": "contemporaryeast0000kokk",
+      "title": "Contemporary Eastern Orthodox and Roman Catholic communications : correspondence of Bishop Athenagoras Kokkinakis and J. Francis Cardinal McIntyre",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "christianorthodo0000kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1952-01-01T00:00:00Z",
+      "identifier": "christianorthodo0000kokk",
+      "title": "Christian Orthodoxy and Roman Catholicism",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "350-afinagor-afinskii-1791-afinagora-afineiskago-filosofa-i-khristianina-razsuzh": {
+      "creator": "Athenagoras of Athens",
+      "date": "1791-01-01T00:00:00Z",
+      "identifier": "350-afinagor-afinskii-1791-afinagora-afineiskago-filosofa-i-khristianina-razsuzh",
+      "title": "350. Afinagora Afineiskago filosofa i khristianina Razsuzhdenie o voskresenii mertvykh...",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "inrealmofredempt0000kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1948-01-01T00:00:00Z",
+      "identifier": "inrealmofredempt0000kokk",
+      "title": "In the realm of redemption : an exposition of the Greek Orthodox doctrine on the sacraments of baptism, confirmation, confession and holy unction",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "libellusprochris0004athe": {
+      "creator": "Athenagoras, active 2nd century",
+      "date": "1891-01-01T00:00:00Z",
+      "identifier": "libellusprochris0004athe",
+      "title": "Libellus pro Christianis oratio de resurrectione cadaverum",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "ante-nicene-fathers-vol-2": {
+      "creator": "Hermas, Tatian, Athenagoras, Theophilus, and Clement of Alexandria",
+      "date": "2000-01-01T00:00:00Z",
+      "identifier": "ante-nicene-fathers-vol-2",
+      "title": "Ante Nicene Fathers, Vol 2",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "thyateiraconfess0000kokk": {
+      "creator": "Kokkinakis, Athenagoras T",
+      "date": "1975-01-01T00:00:00Z",
+      "identifier": "thyateiraconfess0000kokk",
+      "title": "The Thyateira confession : the faith and prayer of Orthodox Christians",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "platoonmansummar0000zako": {
+      "creator": "Zakopoulos, Athenagoras N",
+      "date": "1975-01-01T00:00:00Z",
+      "identifier": "platoonmansummar0000zako",
+      "title": "Plato on man : a summary and critique of his psychology with special reference to pre-Platonic, Freudian, behavioristic, and humanistic psychology",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "embassyforchrist0023athe": {
+      "creator": "Athenagoras, active 2nd century",
+      "date": "1956-01-01T00:00:00Z",
+      "identifier": "embassyforchrist0023athe",
+      "title": "Embassy for the Christians ; The resurrection of the dead",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "worldbeyondgrave0000cava": {
+      "creator": "Cavadas, Athenagoras",
+      "date": "1988-01-01T00:00:00Z",
+      "identifier": "worldbeyondgrave0000cava",
+      "title": "The world beyond the grave",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "bub_gb_DpkSUaBNkuoC": {
+      "creator": "Athēnagoras",
+      "date": "1806-01-01T00:00:00Z",
+      "identifier": "bub_gb_DpkSUaBNkuoC",
+      "title": "Ragionamento di Atenagora intorno alla risurrezione de' morti tradotto dal greco dal co. Gasparo Gozzi e per la prima volta pubblicato in morte di Maria Tarma De Bizzarro",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "bub_gb_MeuBAAAAIAAJ": {
+      "creator": [
+        "Geffcken, Johannes, 1861-1935",
+        "Aristides, active 2nd century",
+        "Athenagoras, active 2nd century"
+      ],
+      "date": "1907-01-01T00:00:00Z",
+      "identifier": "bub_gb_MeuBAAAAIAAJ",
+      "title": "Zwei griechische apologeten",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "gcynagroupresbe00unkngoog": {
+      "creator": "Athenagoras",
+      "date": "1856-01-01T00:00:00Z",
+      "identifier": "gcynagroupresbe00unkngoog",
+      "title": "GĀcynagórou ... Presbeía perì Hristianŵn ... Athenagorae ... Supplicatio pro ...",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "apologetickslea00humpgoog": {
+      "creator": [
+        "Athenagoras, active 2nd century",
+        "Humphreys, David, 1689-1740"
+      ],
+      "date": "1714-01-01T00:00:00Z",
+      "identifier": "apologetickslea00humpgoog",
+      "title": "The Apologeticks of the learned Athenian philosopher Athenagoras, Against the scepticks and infidels of that age. Together with a curious fragment of Justin Martyr on the subject of the resurrection, not published in his works. And two other fragments: the one attributed to Josephus: the other to Methodius, concerning the state of the dead. Both from mss. of the late Reverend Dr. Grabe. With the original Greek printed in the appendix. Done into English, with notes. To which are prefix'd two dissertations: the one concerning the Jewish notion of the resurrection: the other concerning Athenagoras and his remains",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athenagoraatheni00athe": {
+      "creator": [
+        "Athenagoras, active 2nd century",
+        "Fallétti, Girolamo, 1518?-1564. Oratione della natività di Christo"
+      ],
+      "date": "1556-01-01T00:00:00Z",
+      "identifier": "athenagoraatheni00athe",
+      "title": "Athenagora, atheniese, philosopho christiano, Della risurrettione de' morti,",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athenagoraephilo00athe": {
+      "creator": [
+        "Athenagoras, 2nd cent",
+        "Otto, Johann Karl Theodor von, 1816-1897"
+      ],
+      "date": "1857-01-01T00:00:00Z",
+      "identifier": "athenagoraephilo00athe",
+      "title": "Athenagorae philosophi Atheniensis Opera",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athenagoras00owengoog": {
+      "creator": "Athenagoras, active 2nd century",
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "athenagoras00owengoog",
+      "title": "Athenagoras",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athenagorasgesc00athegoog": {
+      "creator": "Athenagoras, active 2nd century",
+      "date": "1908-01-01T00:00:00Z",
+      "identifier": "athenagorasgesc00athegoog",
+      "title": "De resurrectione mortuorum",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athenagorasgesc01athegoog": {
+      "creator": "Jacob Van Beek , Athenagoras",
+      "date": "1908-01-01T00:00:00Z",
+      "identifier": "athenagorasgesc01athegoog",
+      "title": "Athenagoras' geschrift: De resurrectione mortuorum",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "athnagorouathnai00athe": {
+      "creator": [
+        "Athenagoras, 2nd cent",
+        "Gessner, Conrad, 1516-1565",
+        "Nannius, Petrus, 1500-1557",
+        "Athenagoras, 2nd cent. De resurrectione. Latin & Greek"
+      ],
+      "date": "1557-01-01T00:00:00Z",
+      "identifier": "athnagorouathnai00athe",
+      "title": "Athēnagorou Athēnaiou philosophou Christianou apologia peri Christianōn. Tou autou peri anastaseōs nekrōn = Athenagorae Athenie[n]sis philosophi Christiani apologia pro Christianis, ad imperatores Antonium & Commodum. Eiusdem, De resurrectione mortuorum",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "corpusapologeta00moragoog": {
+      "creator": "Justin, Tatian , Athenagoras , Theophilus, Hermias , Quadratus, Marcianus Aristides, Aristo Pellaeus, Miltiades , Melito, Claudius Apollinaris, Prudent Moran",
+      "date": "1969-01-01T00:00:00Z",
+      "identifier": "corpusapologeta00moragoog",
+      "title": "Corpus apologetarum Christianorum saeculi secundi",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "corpusapologeta01moragoog": {
+      "creator": "Justin, Tatian , Athenagoras , Theophilus, Hermias , Quadratus, Marcianus Aristides, Aristo Pellaeus, Miltiades , Melito, Claudius Apollinaris, Prudent Moran",
+      "date": "1969-01-01T00:00:00Z",
+      "identifier": "corpusapologeta01moragoog",
+      "title": "Corpus apologetarum Christianorum saeculi secundi",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "corpusapologeta02moragoog": {
+      "creator": "Justin, Tatian , Athenagoras , Theophilus, Hermias , Quadratus, Marcianus Aristides, Aristo Pellaeus, Miltiades , Melito, Claudius Apollinaris, Prudent Moran",
+      "date": "1969-01-01T00:00:00Z",
+      "identifier": "corpusapologeta02moragoog",
+      "title": "Corpus apologetarum Christianorum saeculi secundi",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "corpusapologeta03moragoog": {
+      "creator": "Justin, Tatian , Athenagoras , Theophilus, Hermias , Quadratus, Marcianus Aristides, Aristo Pellaeus, Miltiades , Melito, Claudius Apollinaris, Prudent Moran",
+      "date": "1969-01-01T00:00:00Z",
+      "identifier": "corpusapologeta03moragoog",
+      "title": "Corpus apologetarum Christianorum saeculi secundi",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "ModernGreekGrec1871Testament11Philippians-ModerniReckyNovyZakon": {
+      "creator": "Stergioulis, Ilion, Acharnes and Petroupolis 1, Larissa and Tirnavos, Ignatios, Iakovos, Lappas, Leucada, Ithaca, Theofilos, Manolatos, Mantineia, Kynouria, Alexandros Papadopoulos, Megara and Salamis, Vartholomeos Katsouris, Mesogeia, Lavreotiki, Nikolaos Hatzinikolaou, Messinia , ecclesia, ekklesia, Savvatos, Monemvasia, Sparta, Efstathios, Konstantinos, Speliotis, Naupactus and Agios Vlasios, Ierotheos Vlachos, New Ionia and Philadelphia, Konstantinos Farantatos, Smyrna, Symeon, Periklis, Koutsas, Alexios Vryonis, Katharevousa, Paronaxia, Paros, Naxos, Antiparos, Kallinikos, Nikolaos, Demenopoulos, Patras, Kristos, Christos, Sklifas, Peristeri, Gerasimos, Zafyris, Phocis, God, Jesus Christ, Early Church, Apostles, Philippians,Î ÎÎµÏÏ, Î¿ ÎÎ·ÏÎ¿ÏÏ Î§ÏÎ¹ÏÏÏÏ, ÎÏÏÏÏÎ¿Î»Î¿Î¹, Î ÏÏÎ¹Î¼Î· ÎÎºÎºÎ»Î·ÏÎ¯Î±, ÏÏÏÏÎ¿Î¹ Î§ÏÎ¹ÏÏÎ¹Î±Î½Î¿Î¯, Gott, Jesus Christus,i primi cristiani, Apostel, Alte Kirche, Die fruhen Christen, Philipien, Athenagoras. Nikolaos, Zakopoulos",
+      "identifier": "ModernGreekGrec1871Testament11Philippians-ModerniReckyNovyZakon",
+      "title": "MODERN GREEK GREC 1871 TESTAMENT 11 PHILIPPIANS - Moderni recky novy zakon",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "supplicatioproch00athe": {
+      "creator": [
+        "Athenagoras, 2nd cent",
+        "Paul, Ludwig"
+      ],
+      "date": "1856-01-01T00:00:00Z",
+      "identifier": "supplicatioproch00athe",
+      "title": "Supplicatio pro Christianis imperatoribus M. Aurelio Antonino et L. Aurelio Commodo, Armeniacis Sarmaticis, et quod maximum est, philosophis;",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "theapologetickso00atheuoft": {
+      "creator": [
+        "Athenagoras, 2nd cent",
+        "Humphreys, David, 1689-1740"
+      ],
+      "date": "1714-01-01T00:00:00Z",
+      "identifier": "theapologetickso00atheuoft",
+      "title": "The apologeticks of the learned Athenian philosopher Athenagoras, I. For the Christian religion. II. For the truth of the resurrection. Against the scepticks and infidels of that age. Together with a curious fragment of Justin Martyr on the subject of the resurrection, not published in his works. And two other fragments: the one attributed to Josephus; the other to Methodius, concerning the state of the dead. Both from MSS. of the late Reverend Dr. Grabe. With the original Greek printed in the appendix. Done into English, with notes. To which are prefix'd two dissertations: the one concerning the Jewish notion of the resurrection; the other concerning Athenagoras and his remains",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "worksath00athe": {
+      "creator": [
+        "Athenagoras, 2nd cent",
+        "Owen, William Baxter, 1843-1917",
+        "March, Franics Andrew, 1825-1911"
+      ],
+      "date": "1876-01-01T00:00:00Z",
+      "identifier": "worksath00athe",
+      "title": "[Works];",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "writingsjustinm00athegoog": {
+      "creator": "Justin, Athenagoras",
+      "date": "1868-01-01T00:00:00Z",
+      "identifier": "writingsjustinm00athegoog",
+      "title": "The Writings of Justin Martyr and Athenagoras",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "writingsofjustin00justuoft": {
+      "creator": [
+        "Justin, Martyr, Saint",
+        "Athenagoras, 2nd cent"
+      ],
+      "date": "1909-01-01T00:00:00Z",
+      "identifier": "writingsofjustin00justuoft",
+      "title": "The writings of Justin Martyr and Athenagoras",
+      "search_author": "Athenagoras",
+      "matched_authors": [
+        "Athenagoras"
+      ]
+    },
+    "31761121415608": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1825-01-01T00:00:00Z",
+      "identifier": "31761121415608",
+      "title": "L'Apologétique : et, les préscriptions de Tertullien",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "IA41549822_0163": {
+      "creator": "Schindler, Tertullian",
+      "date": "1938-01-01T00:00:00Z",
+      "identifier": "IA41549822_0163",
+      "title": "Experimentelle Untersuchungen über die Löslichkeit des Zahnsteins bei verschiedene Wasserstoffionenkonzentration",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "treatisesonmarri0000will": {
+      "creator": "William [translator] Tertullian; Le Saint",
+      "date": "1956-01-01T00:00:00Z",
+      "identifier": "treatisesonmarri0000will",
+      "title": "Treatises on Marriage and Remarriage",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "tertullianapolog0010sist": {
+      "creator": "Sister Emily Joseph Daly and Edwin A. Quain Tertullian; Translated By Rudolph Arbesmann",
+      "date": "1950-01-01T00:00:00Z",
+      "identifier": "tertullianapolog0010sist",
+      "title": "Tertullian Apologetical Works and Minucius Felix Octavius: (Fathers of the Church: A New Translation Volume 10)",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "fathersofchurchd0040tert": {
+      "creator": "Tertullian; Rudolph Arbesman; Sister Emily Joseph Daly; Ediwn A. Quain",
+      "date": "1959-01-01T00:00:00Z",
+      "identifier": "fathersofchurchd0040tert",
+      "title": "The Fathers Of The Church: Disciplinary, Moral And Ascetical Works",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bwb_P8-AHL-560": {
+      "creator": "Tertullian",
+      "date": "1959-01-01T00:00:00Z",
+      "identifier": "bwb_P8-AHL-560",
+      "title": "Disciplinary, Moral and Ascetical Works [The Fathers of the Church, A New Translation: Volume 40]",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bwb_T3-BUN-531": {
+      "creator": "Tertullian",
+      "date": "1917-01-01T00:00:00Z",
+      "identifier": "bwb_T3-BUN-531",
+      "title": "Apology",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1641-1700_tertullians-apologie-_tertullian_1657": {
+      "creator": "Tertullian.",
+      "date": "1657-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_tertullians-apologie-_tertullian_1657",
+      "title": "Tertullians apologie, ... 1657",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1641-1700_tertullians-apology-_tertullian_1655": {
+      "creator": "Tertullian.",
+      "date": "1655-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_tertullians-apology-_tertullian_1655",
+      "title": "Tertullians apology, ... 1655",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1641-1700_tertvllians-apology-or-_tertullian_1655": {
+      "creator": "Tertullian.",
+      "date": "1655-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_tertvllians-apology-or-_tertullian_1655",
+      "title": "Tertvllians apology, or defence of the Christians, ... 1655",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1642": {
+      "creator": "Tertullian.",
+      "date": "1642-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1642",
+      "title": "A true Christian svbiect vnder an heathen prince: ... 1642",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1643": {
+      "creator": "Tertullian.",
+      "date": "1643-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1643",
+      "title": "A true Christian svbiect vnder an heathen prince: ... 1643",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1475-1640_the-seconde-booke-of-ter_tertullian_1550": {
+      "creator": "Tertullian",
+      "date": "1550-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1475-1640_the-seconde-booke-of-ter_tertullian_1550",
+      "title": "The seconde booke of Tertullian... 1550",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1641-1700_tertulliani-opera-_tertullian_1689": {
+      "creator": "Tertullian.",
+      "date": "1689-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_tertulliani-opera-_tertullian_1689",
+      "title": "Tertulliani Opera, ... 1689",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_early-english-books-1641-1700_apologeticus_tertullian_1686": {
+      "creator": "Tertullian.",
+      "date": "1686-01-01T00:00:00Z",
+      "identifier": "bim_early-english-books-1641-1700_apologeticus_tertullian_1686",
+      "title": "Apologeticus. 1686",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722_0": {
+      "creator": "Tertullian",
+      "date": "1722-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722_0",
+      "title": "Tertullian's Prescription against hereticks; and the apologeticks of St. Theophilus Bishop of Antioch to Autolycus against the malicious calumniators of the Christian religion, translated from their respective originals, with notes and preliminary dissertations. By Joseph Betty ... 1722",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "operaqseptimiifl00tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1521-01-01T00:00:00Z",
+      "identifier": "operaqseptimiifl00tert",
+      "title": "Opera Q. Septimii Florentis Tertulliani inter Latinos ecclesiae scriptores primi : sine quorum lectione nullum diem intermittebat olim diuus Cyprianus",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_eighteenth-century_proposals-for-printing-b_tertullian_1722": {
+      "creator": "Tertullian",
+      "date": "1722-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_proposals-for-printing-b_tertullian_1722",
+      "title": "Proposals for printing by subscription in one volume in octavo The apologetick discourses of St. Theophilus Bp. of Antioch to Autolycus against the malicious calumniators of the Christian religion. With Hermias's Irrision of the pagan philosophers: and Tertullian's Prescription against hereticks. Translated from their respective originals, ... By Joseph Betty ... 1722",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722": {
+      "creator": "Tertullian",
+      "date": "1722-01-01T00:00:00Z",
+      "identifier": "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722",
+      "title": "Tertullian's Prescription against hereticks; and the apologeticks of St. Theophilus Bishop of Antioch to Autolycus, against the malicious calumniators of the Christian religion, translated from their respective originals, with notes and preliminary dissertations. By Joseph Betty, ... 1722",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "tertullian-complete-works_202304": {
+      "creator": "Tertullian",
+      "date": "2010-01-01T00:00:00Z",
+      "identifier": "tertullian-complete-works_202304",
+      "title": "Tertullian Complete Works",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticpracti0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1854-01-01T00:00:00Z",
+      "identifier": "apologeticpracti0000tert",
+      "title": "Apologetic and practical treatises",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "lapudicitedepudi0002tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1993-01-01T00:00:00Z",
+      "identifier": "lapudicitedepudi0002tert",
+      "title": "La pudicité = De pudicitia",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "contrelesvalenti0002tert": {
+      "creator": "Tertullian, approximately 160-approximately 230, author",
+      "date": "1980-01-01T00:00:00Z",
+      "identifier": "contrelesvalenti0002tert",
+      "title": "Contre les valentiniens",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "lesspectaclesdes0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1986-01-01T00:00:00Z",
+      "identifier": "lesspectaclesdes0000tert",
+      "title": "Les spectacles = De spectaculis",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "contrehermogne0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230, author",
+      "date": "1999-01-01T00:00:00Z",
+      "identifier": "contrehermogne0000tert",
+      "title": "Contre Hermogène",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "10ALibraryOfFathersOfTheHolyCatholicV10": {
+      "creator": [
+        "Pusey, E. B. (Edward Bouverie), 1800-1882",
+        "Keble, John, 1792-1866",
+        "Newman, John Henry, 1801-1890",
+        "Tertullian"
+      ],
+      "date": "1839-01-01T00:00:00Z",
+      "identifier": "10ALibraryOfFathersOfTheHolyCatholicV10",
+      "title": "Library of fathers of the Holy Catholic Church, Anterior to the Division of the East and West Volume 10: Tertullian Volume I: Apologetic and practical treatises",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "adnationeslibrid0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1929-01-01T00:00:00Z",
+      "identifier": "adnationeslibrid0000tert",
+      "title": "Ad nationes libri duo",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "againstpraxea00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Souter, Alexander, 1873-1949"
+      ],
+      "date": "1920-01-01T00:00:00Z",
+      "identifier": "againstpraxea00tert",
+      "title": "Against Praxeas;",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "againstpraxeas00tertuoft": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Souter, Alexander, 1873-1949"
+      ],
+      "date": "1919-01-01T00:00:00Z",
+      "identifier": "againstpraxeas00tertuoft",
+      "title": "Against Praxeas",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "ante-nicene-fathers-vol-3": {
+      "creator": "Tertullian",
+      "date": "2000-01-01T00:00:00Z",
+      "identifier": "ante-nicene-fathers-vol-3",
+      "title": "Ante Nicene Fathers, Vol 3",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticalwork0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1950-01-01T00:00:00Z",
+      "identifier": "apologeticalwork0000tert",
+      "title": "Apologetical works;",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticirecen00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Rauschen, Gerhard, 1854-1917"
+      ],
+      "date": "1906-01-01T00:00:00Z",
+      "identifier": "apologeticirecen00tert",
+      "title": "Apologetici recensio nova [edidit] Gerardus Rauschen",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticumetad00tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1849-01-01T00:00:00Z",
+      "identifier": "apologeticumetad00tert",
+      "title": "Apologeticum et Ad nationes libri duo",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticusadve00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Bindley, T. Herbert (Thomas Herbert), 1861-1931"
+      ],
+      "date": "1889-01-01T00:00:00Z",
+      "identifier": "apologeticusadve00tert",
+      "title": "Apologeticus adversus gentes pro christianis",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticusadve00tertuoft": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Bindley, T. Herbert (Thomas Herbert), 1861-1931"
+      ],
+      "date": "1889-01-01T00:00:00Z",
+      "identifier": "apologeticusadve00tertuoft",
+      "title": "Apologeticus adversus gentes pro Christianis",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologeticustext00tertuoft": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Oehler, Franz",
+        "Mayor, John E. B. (John Eyton Bickersteth), 1825-1910",
+        "Souter, Alexander, 1873-1949"
+      ],
+      "date": "1917-01-01T00:00:00Z",
+      "identifier": "apologeticustext00tertuoft",
+      "title": "Apologeticus. The text of Oehler annotated, with an introd. by John E.B. Mayor, with a translation by Alex. Souter",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologetiquedete00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Vassoult, J. B"
+      ],
+      "date": "1714-01-01T00:00:00Z",
+      "identifier": "apologetiquedete00tert",
+      "title": "Apologetique de Tertulien, ou, Défense des premiers chretiens contre les calomnies des gentils : avec des notes pour l'éclaircissement des faits [et] des matieres",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologiesjustin00vincgoog": {
+      "creator": "William Reeves , Tertullian, Marcus Minucius Felix, Justin , Vincent",
+      "date": "1709-01-01T00:00:00Z",
+      "identifier": "apologiesjustin00vincgoog",
+      "title": "The Apologies of Justin Martyr, Tertullian, and Minutius Felix in Defence of the Christian ...",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "Apology_201906": {
+      "creator": "Tertullian",
+      "date": "1890-01-01T00:00:00Z",
+      "identifier": "Apology_201906",
+      "title": "Apology",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologydespectac0000tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1931-01-01T00:00:00Z",
+      "identifier": "apologydespectac0000tert",
+      "title": "Apology ; De spectaculis",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologydespectac00tertuoft": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Glover, T. R. (Terrot Reaveley), 1869-1943",
+        "Minucius Felix, Marcus. Octavius",
+        "Rendall, Gerald H., b. 1851"
+      ],
+      "date": "1931-01-01T00:00:00Z",
+      "identifier": "apologydespectac00tertuoft",
+      "title": "Apology. De spectaculis. With an English translation by T.R. Glover. Minucius Felix; with an English translation by Gerald H. Rendall based on the unfinished version by W.C.A. Kerr",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologyoftertul00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Marcus Aurelius, Emperor of Rome, 121-180. Meditations. English",
+        "Reeve, William",
+        "Collier, Jeremy, 1650-1726"
+      ],
+      "date": "1893-01-01T00:00:00Z",
+      "identifier": "apologyoftertul00tert",
+      "title": "The apology of Tertullian",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologyoftertull00tert": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Marcus Aurelius, Emperor of Rome, 121-180. Meditations",
+        "Reeve, William",
+        "Collier, Jeremy, 1650-1726"
+      ],
+      "date": "1900-01-01T00:00:00Z",
+      "identifier": "apologyoftertull00tert",
+      "title": "The apology of Tertullian",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologyoftertull00tertiala": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Marcus Aurelius, Emperor of Rome, 121-180",
+        "Reeve, William",
+        "Collier, Jeremy, 1650-1726"
+      ],
+      "date": "1900-01-01T00:00:00Z",
+      "identifier": "apologyoftertull00tertiala",
+      "title": "The apology of Tertullian",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologyoftertull00tertrich": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Marcus Aurelius, Emperor of Rome, 121-180",
+        "Reeve, William, fl. 1700",
+        "Collier, Jeremy, 1650-1726"
+      ],
+      "date": "1894-01-01T00:00:00Z",
+      "identifier": "apologyoftertull00tertrich",
+      "title": "The Apology of Tertullian",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "apologytertullia00tertuoft": {
+      "creator": [
+        "Tertullian, ca. 160-ca. 230",
+        "Woodham, Henry Annesley"
+      ],
+      "date": "1843-01-01T00:00:00Z",
+      "identifier": "apologytertullia00tertuoft",
+      "title": "The apology of Tertullian : with English notes and a preface intended as an introduction to the study of patristical and ecclesiastical latinity",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "ausgewhlteschrif0001tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1871-01-01T00:00:00Z",
+      "identifier": "ausgewhlteschrif0001tert",
+      "title": "Ausgewählte Schriften des Septimius Tertullianus",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "ausgewhlteschrif0002tert": {
+      "creator": "Tertullian, approximately 160-approximately 230",
+      "date": "1871-01-01T00:00:00Z",
+      "identifier": "ausgewhlteschrif0002tert",
+      "title": "Ausgewählte Schriften des Septimius Tertullianus",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bib_fict_5547591": {
+      "creator": "Tertullian",
+      "date": "1493-12-01T00:00:00Z",
+      "identifier": "bib_fict_5547591",
+      "title": "Q. Septimii Florentis Tertulliani Apologeticus adversus gentes",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
+    },
+    "bub_gb_NtT2m50qKkYC": {
+      "creator": [
+        "Tertullian, approximately 160-approximately 230",
+        "Reifferscheid, August, 1835-1887, ed",
+        "Wissowa, Georg, 1859-1931",
+        "Hartel, Wilhelm August, Ritter von, 1839-1907, joint ed",
+        "Kroymann, E., ed"
+      ],
+      "date": "1890-01-01T00:00:00Z",
+      "identifier": "bub_gb_NtT2m50qKkYC",
+      "title": "Qvinti Septimi Florentis Tertvlliani Opera",
+      "search_author": "Tertullian",
+      "matched_authors": [
+        "Tertullian"
+      ]
     }
   },
   "changes": [
@@ -34150,213 +37191,307 @@
     "M. R. DeHaan": 1795796105.264243,
     "C. H. Mackintosh": 1795796105.264243,
     "Franz Delitzsch": 1795796105.264243,
-    "Arno C. Gaebelein": 1795796105.264243
+    "Arno C. Gaebelein": 1795796105.264243,
+    "Donald Barnhouse": 1795882505.292907,
+    "Merrill F. Unger": 1795882505.292907,
+    "Philo of Alexandria": 1795882505.292907,
+    "Justin Martyr": 1795882505.292907,
+    "Athenagoras": 1795882505.292907,
+    "Tertullian": 1795882505.292907
   },
-  "batch_day": "2026-11-27",
+  "batch_day": "2026-11-28",
   "attempted": [
-    "E. W. Bullinger",
-    "G. H. Pember",
-    "M. R. DeHaan",
-    "C. H. Mackintosh",
-    "Franz Delitzsch",
-    "Arno C. Gaebelein"
+    "Donald Barnhouse",
+    "Merrill F. Unger",
+    "Philo of Alexandria",
+    "Justin Martyr",
+    "Athenagoras",
+    "Tertullian"
   ],
   "daily_changes": [
-    "apocalypseorthed0000ewbu",
-    "4.-the-church-epistles",
-    "thecompanionbible_202504",
-    "appendixes_202504",
-    "McGillLibrary-rbsc_number-in-scripture_BS534B831895-22197",
-    "number-in-scripture",
-    "how-to-enjoy-the-bible",
-    "things-to-come.-vol.-10",
-    "howtoenjoybibleg0000bull",
-    "giverhisgiftsorh0000bull",
-    "isbn_9781934251843_3",
-    "isbn_9781934251669_2",
-    "isbn_9781629041872_4",
-    "isbn_9781440039041",
-    "wordstudiesonhol0000bull",
-    "witnessofstars0000bull",
-    "bullinger-a-critical-lexicon-and-concordance-to-the-english-and-greek-new-testament-1908",
-    "tensermonsonseco0000bull",
-    "commentaryonreve0000bull",
-    "bookofjoboldestl0000bull",
-    "the-witness-of-the-stars-e.-w.-bullinger",
-    "numberinscriptur0000bull",
-    "number-in-scripture-its-supernatural-design-and-spiritual-significance-e.-w.-bullinger-1921",
-    "criticallexiconc0000bull",
-    "in.ernet.dli.2015.260575",
-    "acriticallexico00bullgoog",
-    "bookofjob00bull",
-    "chantscns00leco",
-    "CompanionBibleOT",
-    "criticallexiconc00bull",
-    "cu31924029277047",
-    "figuresofspeechu00bull",
-    "godspurposeinisr00bull",
-    "howtoenjoybibleo00bull",
-    "jstor-25583696",
-    "TheNamesAndTheOrderOfTheBooksOfTheOldTestament",
-    "ThingsToComeVol1-2",
-    "ThingsToComeVol12-14",
-    "ThingsToComeVol15-18",
-    "ThingsToComeVol19-21",
-    "ThingsToComeVol3-5",
-    "ThingsToComeVol6-8",
-    "ThingsToComeVol9-11",
-    "witnessofstars00bull",
-    "witnessofthestar00bulluoft",
-    "11881213bsb",
-    "earthseartliesta0000ghpe",
-    "lordscommand0000ghpe",
-    "greatpropheciesc0001ghpe",
-    "earthsearliestag0000ghpe_t5j2",
-    "theosophybuddhis0000pemb",
-    "earthsearliestag0000pemb",
-    "in.ernet.dli.2015.222681",
-    "earthsearliestag00pemb",
-    "genesisevolution0000mrde_u0a9",
-    "bwb_S0-CPR-272",
-    "secondcomingofje0000mrde_c2x0",
-    "hebrews26twentys0000mrde",
-    "genesisevolution0000mrde_b6i7",
-    "bwb_G5-BQL-104",
-    "jewpalestineinpr0000deha",
-    "bwb_T5-AVQ-877",
-    "bwb_O9-AFD-659",
-    "genesisevolution0000mrde",
-    "portraitsofchris0000mrde",
-    "adventuresinfait0000deha",
-    "bwb_T2-EIA-831",
-    "adventuresinfait0000mrde_t8r9",
-    "simonpeter0000mrde",
-    "laworgraceno9540000deha",
-    "chemistryofblood0000deha_g4c5",
-    "chemistryofblood0000deha",
-    "brokenthingswhyw0000deha",
-    "genesisevolution0000deha",
-    "portraitsofchris0000deha",
-    "danielprophet0000deha",
-    "russia_and_the_united_nations_in_prophecy_M_R_dehaan_1950_201905",
-    "dudeman5685_yahoo_RUNP",
-    "chemistryofblood00deha",
-    "brokenthingswhyw00deha",
-    "danielprophet35s00deha",
-    "laworgrace00deha",
-    "ourdailybread36600deha",
-    "pentecostafter00deha",
-    "secondcomingofje00deha",
-    "whatcanweknowabo00deha",
-    "whydidchristhave00deha",
-    "elijahtishbite0005chma_i6u5",
-    "bwb_P9-EBD-684_6",
-    "notesonbookofexo0000chma",
-    "notesonbookofgen0000chma",
-    "elijahtishbite0005chma",
-    "notesonbookofdeu0002chma_e4q2",
-    "notesonbookofdeu0001chma",
-    "cihm_78393",
-    "cihm_66637",
-    "cihm_94208",
-    "cihm_37847",
-    "cihm_32956",
-    "cihm_32955",
-    "cihm_32954",
-    "cihm_32953",
-    "cihm_32952",
-    "cihm_32951",
-    "cihm_09445",
-    "cihm_00558",
-    "historyofcompton00chanuoft",
-    "eayyim0000fran",
-    "messianischeweis00deli_0",
-    "commentarberdasb00deli",
-    "biblischercommen00deli_1",
-    "sehetwelcheinmen00deli",
-    "india.history.resource.89580",
-    "india.history.resource.89579",
-    "india.history.resource.89574",
-    "india.history.resource.89573",
-    "india.history.resource.78883",
-    "india.history.resource.78881",
-    "india.history.resource.78014",
-    "india.history.resource.74744",
-    "india.history.resource.73273",
-    "india.history.resource.73272",
-    "india.history.resource.73268",
-    "india.history.resource.73267",
-    "diebiblischproph00deli",
-    "11314905bsb",
-    "10410348bsb",
-    "biblischercommen00deli",
-    "biblischercommen00deli_0",
-    "11889925bsb",
-    "11605015bsb",
-    "11331147bsb",
-    "10269605bsb",
-    "10269758bsb",
-    "10410346bsb",
-    "10410352bsb",
-    "10410353bsb",
-    "11156096bsb",
-    "11340782bsb",
-    "adayincapernaum00deliuoft",
-    "adayincapernaum00schogoog",
-    "anewcommentaryo00taylgoog",
-    "anewcommentaryo01taylgoog",
-    "anewcommentgenes00deliuoft",
-    "asystembiblical00wallgoog",
-    "asystembiblical01wallgoog",
-    "baer-delitzsch-masoretic-bible-full",
-    "bibilicalcomment0002fran_n0b4",
-    "biblicalco00deli",
-    "biblicalco2ndjob01deliuoft",
-    "biblicalco2ndjob02deliuoft",
-    "biblicalcoisaiah02deliuoft",
-    "biblicalcomm01keiluoft",
-    "biblicalcomm02keiluoft",
-    "biblicalcomm04keiluoft",
-    "biblicalcommejob01deliuoft",
-    "biblicalcommejob02deliuoft",
-    "biblicalcommen00keil",
-    "biblicalcomment00boltgoog",
-    "biblicalcomment00deligoog",
-    "biblicalcomment00keil",
-    "biblicalcomment00keiluoft",
-    "biblicalcomment01deligoog",
-    "biblicalcomment01unkngoog",
-    "biblicalcomment02deligoog",
-    "biblicalcomment02unkngoog",
-    "biblicalcomment03deligoog",
-    "biblicalcomment04deligoog",
-    "biblicalcomment05deligoog",
-    "biblicalcommenta0000deli",
-    "biblicalcommenta0000deli_l6q7",
-    "biblicalcommenta0000deli_n2v9",
-    "biblicalcommenta0000deli_y2l8",
-    "biblicalcommenta0000fran_o8b8",
-    "biblicalcommenta0000fran_z2k9",
-    "biblicalcommenta0000unse_m9v1",
-    "biblicalcommenta0001deli",
-    "gaebelein-a-c-_-the-history-of-the-scofield-reference-bible",
-    "bookofpsalms0000arno",
-    "prophetezekielan0000arno",
-    "revelation0000unse_w4a2",
-    "actsofapostles0000arno_q5g8",
-    "bwb_C0-ALM-289",
-    "bwb_T5-BAM-364",
-    "bwb_S0-BMC-933",
-    "prophetezekiel0000arno",
-    "annotatedbibleho0001arno",
-    "revelation0000arno_u1t6",
-    "studiesinprophec0000arno",
-    "bwb_P8-CMF-308",
-    "revelationanalys0000arno",
-    "actsofapostles0000arno",
-    "in.ernet.dli.2015.351120",
-    "studiesinprophec31603gut",
-    "TheWorkOfChristPastPresentAndFuture"
+    "ptsem_ethiopian_mss_4-2",
+    "genesisdevotiona0000barn",
+    "expositionsofbib0002barn",
+    "expositionsofbib0004barn",
+    "expositionsofbib0003barn",
+    "expositionsofbib0001barn",
+    "letmeillustratem0000barn",
+    "bibletruthillust0000barn",
+    "expositorymessag0000barn",
+    "crossthroughopen0000barn",
+    "isanybodyupthere0000barn",
+    "lovelife0000barn",
+    "letmeillustrates00barn",
+    "invisiblewarpano00barn",
+    "ungersbibledicti0000merr_o7u1",
+    "ungersbibledicti0000merr_m2w2",
+    "ungersbibledicti0000merr_x6y5",
+    "ungersbibledicti0000merr_b9g0",
+    "priciplesofexpos0000merr",
+    "introductoryguid0000merr_o3b8",
+    "biblicaldemonolo0000unge_q9n1",
+    "bwb_S0-BQA-713",
+    "vinesexpositoryd0000wevi",
+    "ungersbibledicti0000merr_e2z9",
+    "ungersbibledicti0000merr_p5e1",
+    "bwb_Y0-DSN-054",
+    "bwb_W9-CZG-881",
+    "ungersbibledicti0000merr_i1y6",
+    "ungersbibledicti0000merr_a8f4",
+    "ungersbibledicti0000merr_s6i2",
+    "bwb_Y0-CHZ-530",
+    "bwb_S0-AFO-659",
+    "bwb_P9-DUB-958",
+    "acheologyoldtest0000merr",
+    "starlitpathsforp0000merr",
+    "principlesofexpo0000merr_f9w2",
+    "israelaramaeanso0000merr",
+    "godfilledlife0000unse_r4l8",
+    "bwb_W9-CZG-761",
+    "archaeologynewte0000unge",
+    "archaeologyoldte0000merr",
+    "archeologyoldtes0000merr_i1y4",
+    "archeologyoldtes0000merr_x0q3",
+    "archeologyoldtes0000unge",
+    "baptismgiftsofho00unge",
+    "baptizingworkofh0000merr",
+    "beyondcrystalbal0000unge",
+    "biblicaldemonolo0000merr_e2n4",
+    "biblicaldemonolo0000unge_q8e1",
+    "bwb_P9-APK-476",
+    "bwb_S0-ATO-644",
+    "bwb_S0-ATU-676",
+    "bwb_S0-AUM-295",
+    "concisebibledict0000merr",
+    "demonsinworldtod00unge",
+    "famousarchaeolog0000merr",
+    "greatneglectedbi0000merr",
+    "hodderbiblehandb0000unge_i9a0",
+    "israelaramaeanso0000unge",
+    "principlesofexpo0000merr",
+    "principlesofexpo0000merr_u7g5",
+    "ungersbibledicti0000merr",
+    "ungersbibledicti0000unge",
+    "ungersbibledicti0000unge_c8t1",
+    "ungersbiblehandb0000unge",
+    "operaphilonisiud00phil_0",
+    "ayemoshehkefimah00phil",
+    "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_2",
+    "bim_eighteenth-century_philonos-tou-ioudaiou-ta_philo-of-alexandria_1742_1",
+    "the-complete-works-of-philo-complete-and-unabridged",
+    "essentialphilo0000phil",
+    "quaestionesetsol0000phil",
+    "worksofphilojuda0002phil",
+    "operaqvaesvpersv0000phil_n0t5",
+    "operaqvaesvpersv0000phil_w3q9",
+    "operaqvaesvpersv0000phil",
+    "operaqvaesvpersv0003phil",
+    "operaqvaesvpersv0000phil_s2a3",
+    "operaqvaesvpersv0007pt2phil",
+    "operaqvaesvpersv0000phil_m7r9",
+    "operaqvaesvpersv0006phil",
+    "philo0001unse_x2f9",
+    "philo0005unse",
+    "diewerkephilosvo0000phil_n7k3",
+    "diewerkephilosvo0000phil_x3t7",
+    "diewerkephilosvo0000phil_h6t7",
+    "diewerkephilosvo0000phil_y5l3",
+    "diewerkephilosvo0000phil",
+    "diewerkephilosvo0000phil_o1e9",
+    "diewerkephilosvo0001phil",
+    "aboutcontemplati0000phil",
+    "aboutcontemplati00philuoft",
+    "bibliothekdergr00josegoog",
+    "bub_gb_0s3-Xn-5k2MC",
+    "bub_gb_7B9xSYwwsV8C",
+    "bub_gb_7lwLAAAAIAAJ",
+    "bub_gb_7pOj2t15dzQC",
+    "bub_gb__hQJAQAAIAAJ",
+    "bub_gb_BvtFyNx5gVMC",
+    "bub_gb_deLSqg_Ih9QC",
+    "bub_gb_fA44AQAAMAAJ",
+    "bub_gb_hIC6R70QO4kC",
+    "bub_gb_ILIR_SdZ1owC",
+    "bub_gb_JhUJAQAAIAAJ",
+    "bub_gb_jTA1AAAAIAAJ",
+    "bub_gb_Jy8_UMa_B_YC",
+    "bub_gb_kLRzSHTo6vcC",
+    "bub_gb_MI2fQEmNGIQC",
+    "bub_gb_mIpOAAAAYAAJ",
+    "bub_gb_POTm59x8WikC",
+    "bub_gb_rCLWAAAAMAAJ",
+    "bub_gb_sqKFQNgkSycC",
+    "bub_gb_UiZEAQAAMAAJ",
+    "bub_gb_UyLWAAAAMAAJ",
+    "bub_gb_VInXufxZrUwC",
+    "bub_gb_WYtOAAAAYAAJ",
+    "commentaireallgo00phil",
+    "contemplativelif00phil",
+    "cu31924026678130",
+    "desjudenphilobu00philgoog",
+    "diewerkeindeutsc0000phil",
+    "diewerkeindeutsc0000phil_c3e6",
+    "diewerkeindeutsc0000phil_e2g4",
+    "diewerkeindeutsc0000phil_v9q1",
+    "diewerkeindeutsc0000phil_w9n3",
+    "diewerkeindeutsc0002phil",
+    "diewerkeindeutsc0003phil",
+    "diewerkephilosvo02philuoft",
+    "EisOrganonArist00Aris",
+    "elheroeestoico00phil",
+    "IA41547023_0077",
+    "touhagiouioustinouphilosophoukaimarturos",
+    "marcusaureliushi0000marc",
+    "antenicenechrist0002just",
+    "siustiniphilosop12just",
+    "bim_eighteenth-century_tou-hagiou-ioustinou-phi_justin-martyr-saint_1768",
+    "bim_eighteenth-century_st-justin-the-philosoph_justin-martyr-saint_1757",
+    "bim_eighteenth-century_ioustinou-philosophou-ka_justin-martyr-saint_1722",
+    "bim_eighteenth-century_loustinou-philosophou-ka_justin-martyr-saint_1722",
+    "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1719",
+    "bim_eighteenth-century_sancti-justini-philosoph_justin-martyr-saint_1703",
+    "justin-martyr-and-gods-plans-oikonomia",
+    "worksnowextantof0040just",
+    "worksnowextantof0040just_r9f7",
+    "bib_fict_4102644_2",
+    "bib_fict_4102644_1",
+    "operaquaeferuntu03p2just",
+    "operaquaeferuntu0000just",
+    "operaquaeferuntu0002just",
+    "operaquaeferuntu1pt2just",
+    "operaquaeferuntu1pt1just",
+    "operarecensuitpr0000just",
+    "firstapologyseco0000just",
+    "selectionsfromju0000just",
+    "dieapologienjust0000just",
+    "40ALibraryOfFathersOfTheHolyCatholicV40",
+    "ante-nicene-fathers-vol-1",
+    "antenicenefather02robeuoft",
+    "antenicenefather03robeuoft",
+    "antenicenefather04robeuoft",
+    "antenicenefather05robeuoft",
+    "antenicenefather06robeuoft",
+    "antenicenefather08robeuoft",
+    "antenicenefather09robeuoft",
+    "antenicenefather10robeuoft",
+    "apologieprimaapo00just",
+    "apologies00justgoog",
+    "apologiesjustin00gildgoog",
+    "apologiesofjust00just",
+    "apologiesofjusti00just",
+    "apologiesofjusti01reev",
+    "apologiesofjusti02reev",
+    "areplytorevdrge00martgoog",
+    "ATranslationOfTheEpistlesOfClement",
+    "bub_gb_t-nRAAAAMAAJ",
+    "cu31924029180748",
+    "cu31924050431844",
+    "dialogueavectryp01just",
+    "dialogueavectryp02just",
+    "dieapologieenju00krgoog",
+    "diodorvontarsusv00just",
+    "epistletodiognet00just",
+    "fathersofchurch0000unse",
+    "firstapologyofju00just",
+    "firstapologyofju00justuoft",
+    "firstsecondapolo00just_0",
+    "justinmartyrhis00justgoog",
+    "justinmartyrhis01justgoog",
+    "marcusaureliushi00luci",
+    "MN41580ucmf_1",
+    "MN41670ucmf_12",
+    "inrealmofredempt0000athe",
+    "atenagora-supplica-per-cristiani",
+    "parentspriestsas0000kokk",
+    "embassyforchrist00athe",
+    "contemporaryeast00kokk",
+    "bim_early-english-books-1475-1640_the-most-notable-and-exc_athenagoras_1573",
+    "pleaforchristian0000aete",
+    "bim_early-english-books-1641-1700_-op_athenagoras_1682",
+    "bim_eighteenth-century_works-english-the-apo_athenagoras-christian-a_1714",
+    "apotakerygmatamo0000cava",
+    "apotakerygmatamo0002cava",
+    "contemporaryeast0000kokk",
+    "christianorthodo0000kokk",
+    "350-afinagor-afinskii-1791-afinagora-afineiskago-filosofa-i-khristianina-razsuzh",
+    "inrealmofredempt0000kokk",
+    "libellusprochris0004athe",
+    "ante-nicene-fathers-vol-2",
+    "thyateiraconfess0000kokk",
+    "platoonmansummar0000zako",
+    "embassyforchrist0023athe",
+    "worldbeyondgrave0000cava",
+    "bub_gb_DpkSUaBNkuoC",
+    "bub_gb_MeuBAAAAIAAJ",
+    "gcynagroupresbe00unkngoog",
+    "apologetickslea00humpgoog",
+    "athenagoraatheni00athe",
+    "athenagoraephilo00athe",
+    "athenagoras00owengoog",
+    "athenagorasgesc00athegoog",
+    "athenagorasgesc01athegoog",
+    "athnagorouathnai00athe",
+    "corpusapologeta00moragoog",
+    "corpusapologeta01moragoog",
+    "corpusapologeta02moragoog",
+    "corpusapologeta03moragoog",
+    "ModernGreekGrec1871Testament11Philippians-ModerniReckyNovyZakon",
+    "supplicatioproch00athe",
+    "theapologetickso00atheuoft",
+    "worksath00athe",
+    "writingsjustinm00athegoog",
+    "writingsofjustin00justuoft",
+    "31761121415608",
+    "IA41549822_0163",
+    "treatisesonmarri0000will",
+    "tertullianapolog0010sist",
+    "fathersofchurchd0040tert",
+    "bwb_P8-AHL-560",
+    "bwb_T3-BUN-531",
+    "bim_early-english-books-1641-1700_tertullians-apologie-_tertullian_1657",
+    "bim_early-english-books-1641-1700_tertullians-apology-_tertullian_1655",
+    "bim_early-english-books-1641-1700_tertvllians-apology-or-_tertullian_1655",
+    "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1642",
+    "bim_early-english-books-1475-1640_a-true-christian-svbiect_tertullian_1643",
+    "bim_early-english-books-1475-1640_the-seconde-booke-of-ter_tertullian_1550",
+    "bim_early-english-books-1641-1700_tertulliani-opera-_tertullian_1689",
+    "bim_early-english-books-1641-1700_apologeticus_tertullian_1686",
+    "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722_0",
+    "operaqseptimiifl00tert",
+    "bim_eighteenth-century_proposals-for-printing-b_tertullian_1722",
+    "bim_eighteenth-century_tertullians-prescriptio_tertullian_1722",
+    "tertullian-complete-works_202304",
+    "apologeticpracti0000tert",
+    "lapudicitedepudi0002tert",
+    "contrelesvalenti0002tert",
+    "lesspectaclesdes0000tert",
+    "contrehermogne0000tert",
+    "10ALibraryOfFathersOfTheHolyCatholicV10",
+    "adnationeslibrid0000tert",
+    "againstpraxea00tert",
+    "againstpraxeas00tertuoft",
+    "ante-nicene-fathers-vol-3",
+    "ante-nicene-fathers-vol-4",
+    "apologeticalwork0000tert",
+    "apologeticirecen00tert",
+    "apologeticumetad00tert",
+    "apologeticusadve00tert",
+    "apologeticusadve00tertuoft",
+    "apologeticustext00tertuoft",
+    "apologetiquedete00tert",
+    "apologiesjustin00vincgoog",
+    "Apology_201906",
+    "apologydespectac0000tert",
+    "apologydespectac00tertuoft",
+    "apologyoftertul00tert",
+    "apologyoftertull00tert",
+    "apologyoftertull00tertiala",
+    "apologyoftertull00tertrich",
+    "apologytertullia00tertuoft",
+    "ausgewhlteschrif0001tert",
+    "ausgewhlteschrif0002tert",
+    "bib_fict_5547591",
+    "bub_gb_NtT2m50qKkYC"
   ],
   "errors": {},
   "backfill": {
@@ -34437,6 +37572,12 @@
     "M. R. DeHaan": null,
     "C. H. Mackintosh": null,
     "Franz Delitzsch": 2,
-    "Arno C. Gaebelein": null
+    "Arno C. Gaebelein": null,
+    "Donald Barnhouse": null,
+    "Merrill F. Unger": 2,
+    "Philo of Alexandria": 2,
+    "Justin Martyr": 2,
+    "Athenagoras": 2,
+    "Tertullian": 2
   }
 }
