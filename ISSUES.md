@@ -197,3 +197,6 @@ pages are the likely fallback. Do not buy one for this until that is checked. Th
 
 ### November 28 LFBI verification (L1–L6 remain partially open)
 Read-only resource reconciliation verifies 45/45 Acts manifest resources against files and indexed chunks. One exact duplicate pair is reported without deleting either file. Video transcript coverage (16 links), lesson-page completeness and extraction quality remain open. Re-run `lfbi_coverage.py RAW_MANIFEST PROCESSED_MANIFEST` to produce the JSON audit.
+
+### November 28 — Existing Acts transcripts
+The read-only audit now inventories local course transcripts separately from manifest video links. All 16 Acts transcript files are nonempty and have indexed chunks. Their exact video associations remain unverified because the processed manifest has no video records; matching counts alone are not proof of provenance. All 34 regression tests pass. Original captions are preserved.

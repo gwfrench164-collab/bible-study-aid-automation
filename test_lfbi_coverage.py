@@ -29,3 +29,20 @@ class CoverageTests(unittest.TestCase):
             self.assertEqual(len(result['exact_duplicate_files']), 1)
             self.assertEqual(result['videos'][0]['status'], 'transcript_coverage_not_verified')
             self.assertEqual(db.read_bytes(), before)
+
+    def test_transcripts_do_not_imply_video_provenance(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            transcript = root / 'Week_01/transcripts/lesson.txt'
+            transcript.parent.mkdir(parents=True)
+            transcript.write_text('Existing original captions')
+            db = root / 'index.sqlite'
+            with closing(sqlite3.connect(db)) as conn:
+                conn.executescript('CREATE TABLE documents(id INTEGER, rel_path TEXT); CREATE TABLE chunks(id INTEGER, document_id INTEGER);')
+                conn.execute('INSERT INTO documents VALUES (1, ?)', (str(transcript.relative_to(root)),))
+                conn.execute('INSERT INTO chunks VALUES (1, 1)')
+                conn.commit()
+            report = audit({'youtube_links': ['video']}, {}, root, db, root)
+            self.assertEqual(report['verified_indexed_transcripts'], 1)
+            self.assertEqual(report['local_transcripts'][0]['video_link'], 'not_verified')
+            self.assertEqual(report['videos'][0]['status'], 'transcript_coverage_not_verified')

@@ -61,3 +61,6 @@
 - Real Acts audit: 45/45 manifest resources exist and have indexed chunks. Appendix 7 Tongues Overview has identical copies in Week 06 and Week 09; both retained.
 - The 16 manifest videos remain explicitly unverified for transcript coverage. This audit does not establish authenticated lesson-page completeness or extraction accuracy.
 - Automated validation: 33 regression tests passed; coverage fixtures exercise missing, empty, unindexed, duplicate and untracked resources and database preservation.
+
+### November 28 — Existing Acts transcripts
+The read-only audit now inventories local course transcripts separately from manifest video links. All 16 Acts transcript files are nonempty and have indexed chunks. Their exact video associations remain unverified because the processed manifest has no video records; matching counts alone are not proof of provenance. All 34 regression tests pass. Original captions are preserved.

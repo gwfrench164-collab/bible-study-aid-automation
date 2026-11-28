@@ -7,7 +7,7 @@ from pathlib import Path
 import sqlite3
 
 
-def audit(raw, processed, library, database):
+def audit(raw, processed, library, database, course_root=None):
     library = Path(library).resolve()
     with closing(sqlite3.connect(Path(database).resolve().as_uri() + '?mode=ro', uri=True)) as conn:
         indexed = {str((library / path).resolve()): count for path, count in conn.execute(
@@ -17,6 +17,18 @@ def audit(raw, processed, library, database):
     for key in ('downloaded_resources', 'already_available_resources'):
         for item in processed.get(key, []):
             records.setdefault(item.get('url'), []).append(item)
+    transcripts = []
+    if course_root is not None:
+        for path in sorted(Path(course_root).glob('Week_*/transcripts/*.txt')):
+            path = path.resolve()
+            try:
+                size = path.stat().st_size
+                count = indexed.get(str(path), 0)
+                transcripts.append({'path': str(path), 'size': size, 'indexed_chunks': count,
+                                    'status': 'empty' if not size else ('indexed' if count else 'not_indexed'),
+                                    'video_link': 'not_verified'})
+            except OSError as error:
+                transcripts.append({'path': str(path), 'status': 'unreadable', 'error': str(error)})
     resources, hashes = [], {}
     for resource in raw.get('resources', []):
         candidates = []
@@ -42,7 +54,9 @@ def audit(raw, processed, library, database):
             candidates.append(state)
         resources.append({'title': resource.get('title'), 'url': resource.get('url'),
                           'verified_indexed': any(c['status'] == 'indexed' for c in candidates), 'files': candidates})
-    return {'resource_count': len(resources),
+    return {'local_transcripts': transcripts,
+            'verified_indexed_transcripts': sum(t['status'] == 'indexed' for t in transcripts),
+            'resource_count': len(resources),
             'verified_indexed_resources': sum(r['verified_indexed'] for r in resources),
             'resources': resources,
             'exact_duplicate_files': [sorted(paths) for paths in hashes.values() if len(paths) > 1],
@@ -58,4 +72,4 @@ if __name__ == '__main__':
     parser.add_argument('--database', type=Path)
     args = parser.parse_args()
     print(json.dumps(audit(json.loads(args.raw.read_text()), json.loads(args.processed.read_text()),
-                           args.library, args.database or args.library / '99_Index/bible_study.db'), indent=2))
+                           args.library, args.database or args.library / '99_Index/bible_study.db', args.processed.parent), indent=2))
