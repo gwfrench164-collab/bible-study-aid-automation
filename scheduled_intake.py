@@ -16,6 +16,9 @@ from datetime import datetime, timezone
 
 BASE = Path.home() / 'Library/Mobile Documents/com~apple~CloudDocs/Bible_Study_Aid'
 AUTOMATION = BASE / '98_Automation'
+# launchd runs a copy outside iCloud; shared pipeline modules live in the repository.
+if str(AUTOMATION) not in sys.path:
+    sys.path.insert(0, str(AUTOMATION))
 STATE = Path.home() / 'Library/Application Support/BibleStudyAid/intake'
 LOGS = Path.home() / 'Library/Logs/BibleStudyAid/intake'
 LOCK = Path.home() / 'Library/Caches/BibleStudyAid/update.flock'

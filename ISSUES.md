@@ -26,6 +26,10 @@ Database protection added: verified daily snapshots outside iCloud before schedu
 - **L3 / L5 / L6:** Acts raw manifest currently contains 45 resource entries and 16 YouTube links; processed manifest lists 44 downloaded, 1 previously available, 0 queued resources and 0 processed videos. These are historical manifest counts, not evidence that every file/transcript is present or indexed. Full course acceptance remains open.
 - **Roadmap:** User-supplied revision reconciled without removing original review identifiers. No missing handoff documents remain.
 
+### November 28 deployment correction — O3, O9
+
+The real LaunchAgents still invoked an older runner outside the repository. It supplied the dependency-incomplete system interpreter and failed acquisition preflight; its local status also omitted the pending-source state. Updated that actual runner, fixed shared-module resolution, and verified its local lane returned all zero exit codes with `ok_with_pending`. Added an atomic, idempotent installer and preservation/invalid-syntax tests. Full remote-source acquisition remains open. User-committed numbered source copies are retained; LaunchAgents and packaging use canonical filenames.
+
 ---
 
 ## Original Claude review (unaltered)
@@ -190,3 +194,6 @@ pages are the likely fallback. Do not buy one for this until that is checked. Th
 4. Phone access (P1, P2, then R7, P4) and the reading experience (R1, R6, R9).
 5. Search and reference improvements (B1 to B5, R2 to R4, R12).
 6. Bible-first features (F1 to F8), then reMarkable (P6) and housekeeping.
+
+### November 28 LFBI verification (L1–L6 remain partially open)
+Read-only resource reconciliation verifies 45/45 Acts manifest resources against files and indexed chunks. One exact duplicate pair is reported without deleting either file. Video transcript coverage (16 links), lesson-page completeness and extraction quality remain open. Re-run `lfbi_coverage.py RAW_MANIFEST PROCESSED_MANIFEST` to produce the JSON audit.

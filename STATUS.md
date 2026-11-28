@@ -48,3 +48,16 @@
 - Real manual updater verified with Homebrew-first PATH: `index 2 all` completed with exit 0; LFBI intake, indexing, Scripture report, discovery and coverage stages passed. One pending source remains explicit. This does not prove a full backlog download run succeeds.
 - Live schema_migrations contains v1; post-run SQLite quick_check returned ok.
 - Speech recognition retains its separately installed Whisper runtime when intake uses the isolated environment. Updater now passes `--keep-audio` so successful transcription does not remove original audio.
+
+## November 28 installed-runner verification
+
+- Located LaunchAgent ProgramArguments: they execute the Application Support runner, not the repository copy. Installed the corrected runner and verified byte-for-byte agreement.
+- Executed that exact deployed runner: local intake exited zero; all four stage codes were zero; status was `ok_with_pending`, with one empty source still awaiting recovery.
+- Added a safe deployment tool preserving old runner versions and tests for idempotence and refusing invalid Python.
+- A user commit added numbered source-file copies. Those copies are preserved and are not used by the launcher or packaged app.
+
+## November 28 — Acts resource reconciliation
+- Added read-only `lfbi_coverage.py`: matches resource URLs to actual files, checks nonempty content and indexed chunks, and reports SHA-256 duplicate files. It never deletes originals or writes the index.
+- Real Acts audit: 45/45 manifest resources exist and have indexed chunks. Appendix 7 Tongues Overview has identical copies in Week 06 and Week 09; both retained.
+- The 16 manifest videos remain explicitly unverified for transcript coverage. This audit does not establish authenticated lesson-page completeness or extraction accuracy.
+- Automated validation: 33 regression tests passed; coverage fixtures exercise missing, empty, unindexed, duplicate and untracked resources and database preservation.

@@ -129,3 +129,7 @@ Each download source is bounded by `BIBLE_STUDY_SOURCE_TIMEOUT` (90 seconds by d
 Empty source files are preserved and recorded in `99_Index/index_pending.json`; they are not indexed as blank content, deleted or represented as successfully recovered. Scheduled local intake reports `ok_with_pending` when available files processed successfully but recovery remains. Actual extraction failures continue in `index_errors.json` and cause failure. The Update status page shows this distinction.
 
 Successful updater transcription now preserves audio using `--keep-audio`. Storage retention needs deliberate management rather than automatic deletion of originals.
+
+## Scheduled runner deployment
+
+LaunchAgents invoke `~/Library/Application Support/BibleStudyAid/intake/scheduled_intake.py`, a separate local copy. After any runner change, execute `python install_intake_runner.py`. It takes the updater lock, syntax-checks the new runner, preserves the prior version in `runner-history`, and atomically installs the update. Shared modules are resolved from the automation repository. A matching source checkout alone is not evidence that scheduled jobs use the new code.

@@ -17,3 +17,5 @@
 - Update ISSUES.md, ROADMAP.md and STATUS.md after each milestone. Distinguish tested code, deployed app and verified remote state.
 - Rebuild the packaged Mac app after GUI changes, verify its signature, retain a rollback copy and verify local/remote commit IDs before claiming GitHub synchronization.
 - Keep generated catalog changes separate from code commits. Do not rewrite history or remove user files.
+
+- After changing `scheduled_intake.py`, run `install_intake_runner.py` under the shared lock and verify the deployed copy in Application Support. LaunchAgents do not execute the repository copy. Test the installed runner, not only source.
