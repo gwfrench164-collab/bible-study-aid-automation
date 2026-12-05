@@ -11,14 +11,19 @@ import tempfile
 from library_settings import INDEX_PATH
 
 
-def backup_database(source, directory):
+def backup_database(source, directory, unique_label=None):
     source, directory = Path(source), Path(directory)
     if not source.is_file():
         raise FileNotFoundError(source)
     directory.mkdir(parents=True, exist_ok=True)
     identity = hashlib.sha256(str(source.resolve()).encode()).hexdigest()[:10]
-    destination = directory / (source.stem + '-' + identity + '-' + datetime.now(timezone.utc).strftime('%Y%m%d') + '.sqlite')
-    if destination.exists():
+    if unique_label:
+        # A maintenance snapshot is never a reused daily one: it is the exact starting point of the change.
+        stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+        destination = directory / (source.stem + '-' + identity + '-' + unique_label + '-' + stamp + '.sqlite')
+    else:
+        destination = directory / (source.stem + '-' + identity + '-' + datetime.now(timezone.utc).strftime('%Y%m%d') + '.sqlite')
+    if destination.exists() and not unique_label:
         with closing(sqlite3.connect(destination.as_uri()+'?mode=ro',uri=True)) as previous:
             if previous.execute('PRAGMA quick_check').fetchone() != ('ok',):
                 raise RuntimeError('Existing backup failed integrity check; preserve it for investigation')

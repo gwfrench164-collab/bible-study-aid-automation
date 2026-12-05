@@ -9,7 +9,15 @@ def fingerprints(conn):
     conn.execute('CREATE INDEX IF NOT EXISTS idx_chunks_document ON chunks(document_id)')
     conn.execute('CREATE INDEX IF NOT EXISTS idx_chunk_refs_chunk ON chunk_refs(chunk_id)')
 
-MIGRATIONS=((1,'Incremental document fingerprints',fingerprints),)
+def reference_source(conn):
+    """Remember where each Scripture link came from, so hand-made links survive a parser rebuild."""
+    columns={r[1] for r in conn.execute('PRAGMA table_info(chunk_refs)')}
+    if 'source' not in columns:
+        conn.execute("ALTER TABLE chunk_refs ADD COLUMN source TEXT NOT NULL DEFAULT 'parser'")
+    conn.execute('CREATE INDEX IF NOT EXISTS idx_chunk_refs_source ON chunk_refs(source)')
+
+MIGRATIONS=((1,'Incremental document fingerprints',fingerprints),
+            (2,'Record the origin of each Scripture link (parser or curated)',reference_source))
 
 
 def migrate(conn, migrations=MIGRATIONS):

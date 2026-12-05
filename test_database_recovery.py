@@ -27,11 +27,12 @@ class RecoveryTests(unittest.TestCase):
             db.execute('CREATE TABLE documents(id INTEGER PRIMARY KEY)')
             db.execute('CREATE TABLE chunks(id INTEGER,document_id INTEGER)')
             db.execute('CREATE TABLE chunk_refs(chunk_id INTEGER)');db.commit()
+            from database_migrations import MIGRATIONS as MIGRATIONS_NOW
             migrate(db);migrate(db)
-            self.assertEqual(db.execute('SELECT count(*) FROM schema_migrations').fetchone(),(1,))
+            self.assertEqual(db.execute('SELECT count(*) FROM schema_migrations').fetchone(),(len(MIGRATIONS_NOW),))
             def fail(c):
                 c.execute('CREATE TABLE must_rollback(x)');raise RuntimeError('injected failure')
             from database_migrations import MIGRATIONS
-            with self.assertRaises(RuntimeError):migrate(db,(*MIGRATIONS,(2,'failure',fail)))
+            with self.assertRaises(RuntimeError):migrate(db,(*MIGRATIONS,(99,'failure',fail)))
             self.assertFalse(db.execute("SELECT 1 FROM sqlite_master WHERE name='must_rollback'").fetchone())
-            self.assertEqual(db.execute('SELECT count(*) FROM schema_migrations').fetchone(),(1,))
+            self.assertEqual(db.execute('SELECT count(*) FROM schema_migrations').fetchone(),(len(MIGRATIONS_NOW),))
