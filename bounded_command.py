@@ -4,13 +4,26 @@ import argparse, os, signal, subprocess, sys
 
 def run(command, timeout):
     child=subprocess.Popen(command,start_new_session=True)
+    def signal_group(sig):
+        """Signal the child's process group. macOS can answer EPERM for a group that is already gone."""
+        try:
+            os.killpg(child.pid, sig)
+        except ProcessLookupError:
+            return False
+        except PermissionError:
+            try:
+                child.send_signal(sig)  # at least stop the direct child
+            except (ProcessLookupError, PermissionError):
+                pass
+            return child.poll() is None
+        return True
     def stop():
-        try:os.killpg(child.pid,signal.SIGTERM)
-        except ProcessLookupError:return
+        if not signal_group(signal.SIGTERM):
+            child.wait()
+            return
         try:child.wait(timeout=3)
         except subprocess.TimeoutExpired:pass
-        try:os.killpg(child.pid,signal.SIGKILL)
-        except ProcessLookupError:pass
+        signal_group(signal.SIGKILL)
         child.wait()
     def interrupted(signum,frame):
         stop();raise SystemExit(128+signum)
