@@ -21,19 +21,13 @@ AUTHORS = {
 
 
 def link_passages(db, data):
-    for work in data["works"]:
-        if not work.get("passages"):
-            continue
-        source = Path(work["local_path"])
-        if hashlib.sha256(source.read_bytes()).hexdigest() != work["sha256"]:
-            raise ValueError(f"Edition changed: {source}")
-        chunks = db.execute("SELECT c.id,c.content FROM chunks c JOIN documents d ON c.document_id=d.id WHERE d.rel_path=?", (str(source),)).fetchall()
-        for passage in work["passages"]:
-            ids = [i for i, text in chunks if passage["anchor"] in " ".join(text.split())]
-            if len(ids) != 1:
-                raise ValueError(f"Recheck indexed passage: {passage['anchor']}")
-            key = (ids[0], passage["reference"])
-            db.execute("INSERT INTO chunk_refs(chunk_id,scripture_ref) SELECT ?,? WHERE NOT EXISTS (SELECT 1 FROM chunk_refs WHERE chunk_id=? AND scripture_ref=?)", key + key)
+    """Attach hand-verified Scripture links; they are marked 'curated' so a parser rebuild keeps them."""
+    from database_migrations import migrate
+    from curated_links import expected_links, apply_links
+    if db.in_transaction:
+        db.commit()
+    migrate(db)
+    apply_links(db, expected_links(db, data))
 
 
 def fetch(names, after=None):

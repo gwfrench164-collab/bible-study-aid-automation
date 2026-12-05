@@ -396,6 +396,11 @@ def load_netscape_cookies(cookies_path: Optional[Path]):
 
     jar = requests.cookies.RequestsCookieJar()
     for line in cookies_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        # Browsers write HttpOnly cookies (usually the login session) as "#HttpOnly_<domain>".
+        # Every other line starting with "#" is a comment.
+        http_only = line.startswith("#HttpOnly_")
+        if http_only:
+            line = line[len("#HttpOnly_"):]
         if not line or line.startswith("#"):
             continue
         parts = line.split("\t")

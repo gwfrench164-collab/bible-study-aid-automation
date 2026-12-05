@@ -19,7 +19,7 @@ class IngestionTests(unittest.TestCase):
             with patch.object(indexer,'read_text',return_value=''):
                 with self.assertRaises(RuntimeError):indexer.index_file(db,path)
             self.assertEqual(db.execute('SELECT content FROM chunks').fetchall(),before)
-            self.assertGreater(rebuild(db),0)
+            self.assertGreater(rebuild(db,{'works':[]})['parser_rows_after'],0)
             self.assertEqual(db.execute('SELECT content FROM chunks').fetchall(),before)
             self.assertIn(('Romans 8:28',),db.execute('SELECT scripture_ref FROM chunk_refs').fetchall())
 
