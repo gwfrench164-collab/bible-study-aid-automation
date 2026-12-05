@@ -9,23 +9,78 @@ NAMES['psalm'] = 'Psalms'
 for name, book in list(NAMES.items()):
     if name[:2] in {'1 ', '2 ', '3 '}:
         NAMES[{'1':'i','2':'ii','3':'iii'}[name[0]] + name[1:]] = book
-PATTERN = re.compile(r"(?<!\w)(" + '|'.join(re.escape(n) for n in sorted(NAMES,key=len,reverse=True)) +
-    r")\.?\s+(\d+)(?:\s*:\s*(\d+)(?:\s*[-–—]\s*(\d+))?)?(?!\d)", re.I)
+
+# Short forms that are also ordinary words or common letter pairs ("re 3", "ex 5",
+# "Act 2, scene 7"). Inside documents they count only as a capitalized form followed
+# by chapter:verse ("Re 12:9"), or with a period and a verse ("ex. 15:22").
+AMBIGUOUS = {'ge', 'ex', 'le', 'nu', 'ne', 'ro', 're', 'est', 'pro', 'col', 'act', 'mt', 'mk', 'lk',
+             'lu', 'jn', 'joh', 'num', 'lam', 'jam', 'hag', 'mic', 'dan', 'jon', 'joe', 'song'}
+# Full names that are also common words: lowercase without a verse is just prose.
+PROSE_WORDS = {'numbers', 'job', 'acts', 'mark', 'judges'}
+
+PATTERN = re.compile(r"(?<![\w'\u2019])(" + '|'.join(re.escape(n) for n in sorted(NAMES, key=len, reverse=True)) +
+    r")(\.?)\s+(\d+)(?:\s*:\s*(\d+)(?:\s*[-\u2013\u2014]\s*(?:(\d+)\s*:\s*)?(\d+))?)?(?!\d)", re.I)
+# ", 18" or ", 18-20" continuing a verse list, only when the list clearly ends there
+# (so "John 3:16, 18 people came" is not read as John 3:18).
+CONTINUATION = re.compile(r"\s*,\s*(\d+)(?:\s*[-\u2013\u2014]\s*(\d+))?(?=\s*(?:[,;.)\]]|$|and\b|&))")
 
 
-def extract_references(text):
-    refs=set()
+def _verse_ok(value):
+    return 1 <= int(value) <= 176
+
+
+def extract_references(text, mode='document'):
+    """Return canonical references found in text.
+
+    mode='document' (default) is strict and is what indexing uses.
+    mode='query' is forgiving and is for what a person types in the search box.
+    A cross-chapter range such as Rom 8:28-9:3 is stored as its two end verses
+    until the search code understands ranges across chapters.
+    """
+    strict = mode != 'query'
+    refs = set()
     for match in PATTERN.finditer(text):
-        name, chapter, first, last=match.groups()
-        book=NAMES[name.casefold()]; chapter=int(chapter)
+        name, dot, chapter, first, end_chapter, last = match.groups()
+        key = name.casefold()
+        book = NAMES[key]
+        chapter = int(chapter)
+        if strict:
+            if key in AMBIGUOUS:
+                if not first:
+                    continue
+                if not (name[0].isupper() or dot):
+                    continue
+            if key in PROSE_WORDS and not first and name[0].islower():
+                continue
         if BOOK_CHAPTER_LIMITS[book] == 1 and not first and chapter != 1:
-            first=str(chapter);chapter=1
-        if not 1 <= chapter <= BOOK_CHAPTER_LIMITS[book]: continue
-        if first and (int(first) < 1 or int(first) > 176): continue
-        if last and (int(last) < int(first) or int(last) > 176): continue
-        # Lowercase common nouns without a verse are ambiguous prose.
-        if name in {'numbers','job','acts','mark'} and not first: continue
-        ref=f'{book} {chapter}'
-        if first: ref += ':'+str(int(first)) + ('-'+str(int(last)) if last else '')
+            first = str(chapter)
+            chapter = 1
+        if not 1 <= chapter <= BOOK_CHAPTER_LIMITS[book]:
+            continue
+        if first and not _verse_ok(first):
+            continue
+        if end_chapter:
+            end_chapter = int(end_chapter)
+            if not (chapter < end_chapter <= BOOK_CHAPTER_LIMITS[book]) or not _verse_ok(last):
+                continue
+            refs.add(f'{book} {chapter}:{int(first)}')
+            refs.add(f'{book} {end_chapter}:{int(last)}')
+            continue
+        if last and (int(last) < int(first) or not _verse_ok(last)):
+            continue
+        ref = f'{book} {chapter}'
+        if first:
+            ref += ':' + str(int(first)) + ('-' + str(int(last)) if last else '')
         refs.add(ref)
+        if first and strict:
+            position = match.end()
+            while True:
+                more = CONTINUATION.match(text, position)
+                if not more:
+                    break
+                low, high = more.groups()
+                if not _verse_ok(low) or (high and (int(high) < int(low) or not _verse_ok(high))):
+                    break
+                refs.add(f'{book} {chapter}:{int(low)}' + (f'-{int(high)}' if high else ''))
+                position = more.end()
     return sorted(refs)

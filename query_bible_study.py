@@ -232,7 +232,7 @@ def get_topic_anchor_rules(query: str):
 def extract_query_reference(query: str):
     from scripture_references import PATTERN, extract_references
     for match in PATTERN.finditer(query):
-        refs = extract_references(match.group())
+        refs = extract_references(match.group(), mode='query')  # forgiving: this is what a person typed
         if refs:
             return refs[0]
     return None
